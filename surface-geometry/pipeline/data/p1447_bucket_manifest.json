@@ -1,0 +1,75 @@
+{
+ "bucket": "https://vesuvius-challenge-open-data.s3.amazonaws.com",
+ "objects": [
+  {
+   "key": "PHerc1447/segments/20260928183143-w058/surface-volumes/8.64um-1.2m-116keV-volume-20250521151220.zarr/.zattrs",
+   "bytes": 3466,
+   "sha256": "8e14aba271e233b252029e8278526ca9297998db9114f9c4b73d802ab0602d00"
+  },
+  {
+   "key": "PHerc1447/segments/20260928183143-w058/surface-volumes/8.64um-1.2m-116keV-volume-20250521151220.zarr/0/.zarray",
+   "bytes": 204,
+   "sha256": "7ed548bfe4056c2767d5471342ca209c37669b85b6c275d5a63a3a4e43ce819a"
+  },
+  {
+   "key": "PHerc1447/segments/20260928183143-w058/mesh/20260928183143-on-20250521151220-8.64um.tifxyz/meta.json",
+   "bytes": 287,
+   "sha256": "7354b092ed7add4459b95f64c1c79123226a5599fcf4fbeb73b0348b078f2a2a"
+  },
+  {
+   "key": "PHerc1447/segments/20260928183143-w058/mesh/20260928183143-on-20250521151220-8.64um.tifxyz/x.tif",
+   "bytes": 370198,
+   "sha256": "7dd6ffcf44553294a85a80db319b22dfdd53d1dcaf8f2eba3501c999ef4f5c3c"
+  },
+  {
+   "key": "PHerc1447/segments/20260928183143-w058/mesh/20260928183143-on-20250521151220-8.64um.tifxyz/y.tif",
+   "bytes": 370198,
+   "sha256": "063128a1e298009a7223677ce309fb5c5350baf2264e350a88aad653c1686358"
+  },
+  {
+   "key": "PHerc1447/segments/20260928183143-w058/mesh/20260928183143-on-20250521151220-8.64um.tifxyz/z.tif",
+   "bytes": 370198,
+   "sha256": "be23d7c00a23cd47ca1b88a91b4283e34e875a75c31c0cd963a38b665470dc1d"
+  },
+  {
+   "key": "PHerc1447/segments/20260928183143-w058/ink-detection/PHerc1447-20260928183143-8.64um-1.2m-116keV-volume-20250521151220-20261019111505-reader-v3-tile384-stride192.tif",
+   "bytes": 11836182,
+   "sha256": "7c60fabd571175929d3fd98e98616fe37807dae300a60a4d9a4489fd9c0da810"
+  },
+  {
+   "key": "PHerc1447/segments/20260928183144-w060/surface-volumes/8.64um-1.2m-116keV-volume-20250521151220.zarr/.zattrs",
+   "bytes": 3466,
+   "sha256": "2c292f77df0643af5a69da19059a40b7b09052a4db6cd543f1418280e9f5eb2a"
+  },
+  {
+   "key": "PHerc1447/segments/20260928183144-w060/surface-volumes/8.64um-1.2m-116keV-volume-20250521151220.zarr/0/.zarray",
+   "bytes": 204,
+   "sha256": "e21bc3e3d1ff38e7dc1a50311c9a3690820fa3bf387bec1565a31dbbd8d9166d"
+  },
+  {
+   "key": "PHerc1447/segments/20260928183144-w060/mesh/20260928183144-on-20250521151220-8.64um.tifxyz/meta.json",
+   "bytes": 282,
+   "sha256": "0d3fae14ff9bd548556f4cd014dc66c5b2703aa62b39f49ffc76825b35f01fbb"
+  },
+  {
+   "key": "PHerc1447/segments/20260928183144-w060/mesh/20260928183144-on-20250521151220-8.64um.tifxyz/x.tif",
+   "bytes": 388214,
+   "sha256": "95236e6d94862ab0da66929ce8a44fc3f392220deda5a64df733f2a5e941695e"
+  },
+  {
+   "key": "PHerc1447/segments/20260928183144-w060/mesh/20260928183144-on-20250521151220-8.64um.tifxyz/y.tif",
+   "bytes": 388214,
+   "sha256": "513148b4bf7bbbd7a6f1d9a890450b9f34d191ba6bbf31bd81a4cd1fff900620"
+  },
+  {
+   "key": "PHerc1447/segments/20260928183144-w060/mesh/20260928183144-on-20250521151220-8.64um.tifxyz/z.tif",
+   "bytes": 388214,
+   "sha256": "0f3a725515a151ead4c60a8c870e9428d937d061def0c1911985a80044dfba32"
+  },
+  {
+   "key": "PHerc1447/segments/20260928183144-w060/ink-detection/PHerc1447-20260928183144-8.64um-1.2m-116keV-volume-20250521151220-20261019111505-reader-v3-tile384-stride192.tif",
+   "bytes": 11380507,
+   "sha256": "6e4c454fd5c35d36ae2b175a2a2eb9c0ce5a0c5d59687a383bd9c3377ca34ed8"
+  }
+ ]
+}

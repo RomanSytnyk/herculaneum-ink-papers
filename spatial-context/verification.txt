@@ -1,0 +1,14 @@
+All 46 regional entries match the original frame-level calculations.
+120 rank entries, 60 boundary comparisons and 180 pair categories reproduced.
+Regional contrasts over 75 paired placements and all shared-statistics contrasts reproduced.
+All local Markdown links resolved.
+All 10 inputs independently rebuilt from the prior archives. All 30 source hashes verified.
+K: corrected window minus tiles +0.169669, 4/5 positive, primary rule met.
+K: correction minus neutral +0.008905, 5/5 positive, mean below 0.020.
+Primary support: 82516 ink and 82548 background sites.
+All 15 sparse-mask regions had larger excesses at actual boundaries than at shifted lines.
+All 60 partitions of ink-background pairs agree with the corresponding AUC differences.
+All numerical cells of Tables 2 to 4 agree with the manuscript.
+PASS. 18 recalculated CSV files match the reference tables.
+A standalone copy without the article or source scripts produced 18 identical results.
+Changed input, changed manuscript table and nonempty output directory each failed as expected.

@@ -1,0 +1,5 @@
+field,test,index,hits,observed,fraction,within_limit
+full_A,block_permutation,1,29543,58072,0.5087305414,False
+full_A,block_permutation,2,30484,59304,0.5140294078,False
+first_crop,uncut_component,1,15757,20384,0.7730082418,NA
+first_crop,uncut_component,2,31620,41440,0.7630308880,NA

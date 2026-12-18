@@ -1,0 +1,35 @@
+{
+ "bucket": "https://vesuvius-challenge-open-data.s3.amazonaws.com",
+ "objects": [
+  {
+   "key": "PHerc0841/segments/20260220213127-w00/surface-volumes/9.366um-1.2m-113keV-volume-20250821151531.zarr/.zattrs",
+   "bytes": 3498,
+   "sha256": "4d9f13361c8d10c895f268cc06d91bbbb973d338e073413db1960fe73e3812e8"
+  },
+  {
+   "key": "PHerc0841/segments/20260220213127-w00/surface-volumes/9.366um-1.2m-113keV-volume-20250821151531.zarr/.zgroup",
+   "bytes": 19,
+   "sha256": "2b31f1f542fb152b20ff3afe0da0ed76e15b34cd4320854e2d1e6d8671b29d85"
+  },
+  {
+   "key": "PHerc0841/segments/20260220213127-w00/surface-volumes/9.366um-1.2m-113keV-volume-20250821151531.zarr/0/.zarray",
+   "bytes": 204,
+   "sha256": "05d70529bf79232bc34fbaded9a9991e0c73f8551283659a901cd31580ce0e5d"
+  },
+  {
+   "key": "PHerc0841/segments/20260220213127-w00/surface-volumes/9.366um-1.2m-113keV-volume-20250821151531.zarr/1/.zarray",
+   "bytes": 204,
+   "sha256": "4bf54ea4a8225f45224e8a377fb30a9f4973b027372d47d24c307ac86122728b"
+  },
+  {
+   "key": "PHerc0841/segments/20260220213127-w00/ink-detection/PHerc0841-20260220213127-9.366um-1.2m-113keV-volume-20250821151531-20261019111505-reader-v3-tile384-stride192.tif",
+   "bytes": 6451252,
+   "sha256": "6af789dd3001143a55875e0b6ccf7973e8a32cbc97bd35f6fb625038c5e33916"
+  },
+  {
+   "key": "PHerc0841/segments/20260220213127-w00/ink-detection/PHerc0841-20260220213127-9.366um-1.2m-113keV-volume-20250821151531-20261128161652-reader-v4-tile384-stride192.tif",
+   "bytes": 6682377,
+   "sha256": "cf5bae72516b1869b2a43a3b8933f0d7b50a8d59d6fe9b1ae2a2737dc53bba40"
+  }
+ ]
+}

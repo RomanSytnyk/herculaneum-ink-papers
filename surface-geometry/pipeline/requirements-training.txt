@@ -1,0 +1,3 @@
+-r requirements-inference.txt
+pyarrow==22.0.0
+scikit-learn==1.9.1

@@ -1,0 +1,19 @@
+18 December 2026
+Isolated CPU replay with Python 3.11.18, NumPy 2.4.6 and SciPy 1.17.1.
+Both entry points ran from a separate working directory.
+Numerical checks use the four specified windings and development fragment.
+The validation also compared these results with the earlier analysis archives.
+
+Rebuilt w029 from 346 blocks
+Rebuilt w033 from 337 blocks
+Rebuilt w047 from 346 blocks
+Rebuilt w051 from 346 blocks
+Rebuilt 343 from 426 blocks
+Raw-block and archived results agree for all five windows.
+Roll checks passed. Four windings, 305607 triples. One development fragment, 83415 triples.
+Table 2 and Figures 1 and 2. Checks included 160 permutations and 135 storage settings.
+Compared 20 direct r and Q estimates with the earlier archive. Maximum difference 4.04121180963557e-14
+Compared 160 permutation rows, including all six controls and matches. Maximum difference 1.5765166949677223e-14
+Compared 135 storage decisions, Q, changes in Q, clipping rate and NRMSE. Maximum difference 1.4876988529977098e-14
+All five alignment decisions, translations and scores matched. Maximum difference 0.0
+Verified identical numerical tables from raw and supplied cell inputs.

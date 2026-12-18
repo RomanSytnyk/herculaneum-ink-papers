@@ -1,0 +1,92 @@
+{
+  "shape": [
+    266,
+    266,
+    266
+  ],
+  "origin": [
+    12768,
+    4123,
+    3990
+  ],
+  "reference": {
+    "n_votes": 274,
+    "votes": 40.0,
+    "n_seeds": 3684,
+    "n_patches": 232,
+    "n_skipped_redundant": 43,
+    "touched_frac": 0.28903114887677106,
+    "seconds": 96.9
+  },
+  "actual": {
+    "n_votes": 274,
+    "votes": 40.0,
+    "n_seeds": 3684,
+    "n_patches": 232,
+    "n_skipped_redundant": 43,
+    "touched_frac": 0.28903114887677106,
+    "seconds": 276.5
+  },
+  "m7": {
+    "n": 18821096,
+    "different": 0,
+    "max_abs": 0,
+    "mean_abs": 0.0,
+    "sha256_archive": "320742dfc46f04d8b2f4c7fb00221ff5ac7afc1eae4b98ea0cbed9eec5e672b5",
+    "sha256_fresh": "320742dfc46f04d8b2f4c7fb00221ff5ac7afc1eae4b98ea0cbed9eec5e672b5"
+  },
+  "score": {
+    "n": 18821096,
+    "different": 0,
+    "max_abs": 0,
+    "mean_abs": 0.0,
+    "sha256_archive": "e8cb15636032e9ac5a761171e0bb48a634982a1fc8c99497f8b2b7593bbca1e9",
+    "sha256_fresh": "e8cb15636032e9ac5a761171e0bb48a634982a1fc8c99497f8b2b7593bbca1e9"
+  },
+  "written": {
+    "n": 18821096,
+    "different": 0,
+    "max_abs": 0,
+    "mean_abs": 0.0,
+    "sha256_archive": "1d1f6952c0d3111b3343091a8c9e820dbc352bcd20b09fe7a740b4895fda7fa3",
+    "sha256_fresh": "1d1f6952c0d3111b3343091a8c9e820dbc352bcd20b09fe7a740b4895fda7fa3"
+  },
+  "score_on_common": {
+    "n": 5439883,
+    "different": 0,
+    "max_abs": 0,
+    "mean_abs": 0.0
+  },
+  "support": {
+    "old": 5439883,
+    "new": 5439883,
+    "gained": 0,
+    "lost": 0,
+    "old_invalid": 0,
+    "new_invalid": 0
+  },
+  "trace_differences": [],
+  "exact_voxel_replay": true,
+  "point_replay": {
+    "points_inside_any_offset": 32,
+    "points_with_crop_write": 24,
+    "samples": {
+      "n": 15000,
+      "different": 0,
+      "max_abs": 0,
+      "mean_abs": 0.0
+    },
+    "flags": {
+      "n": 15000,
+      "different": 0,
+      "max_abs": 0,
+      "mean_abs": 0.0
+    },
+    "maxima": {
+      "n": 3000,
+      "different": 0,
+      "max_abs": 0,
+      "mean_abs": 0.0
+    }
+  }
+}

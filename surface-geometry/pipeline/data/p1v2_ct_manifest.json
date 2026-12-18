@@ -1,0 +1,1795 @@
+{
+ "bucket": "https://vesuvius-challenge-open-data.s3.amazonaws.com",
+ "objects": [
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/99/32/31",
+   "bytes": 2097152,
+   "sha256": "eba1400d6fdf2f628cd2b89594dcf26e6d956ceb01a7e25c6a09263fc621888e"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/99/32/32",
+   "bytes": 2097152,
+   "sha256": "50e524cd8c47c34e2f048864b76a9a486e1ed0340223f6e392d0cdefe872dfde"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/99/32/33",
+   "bytes": 2097152,
+   "sha256": "e50ef096f6c7fa979331fb05a9cc36d58c40bcfc6112341b703663c9b87b169e"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/99/33/31",
+   "bytes": 2097152,
+   "sha256": "4f18fca4c7b940690487f4c0b6d6f0dc92eb52d7c34c3c01f219dad8e5b98c60"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/99/33/32",
+   "bytes": 2097152,
+   "sha256": "60f33a9387f57e8d17f572d3ee94360b6216eb31fbb63e9ab68eab661258c6b2"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/99/33/33",
+   "bytes": 2097152,
+   "sha256": "d025364d5ad23211b20bd538f8ec6c922e37f1c35c3e516704da235ad281f02e"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/99/34/31",
+   "bytes": 2097152,
+   "sha256": "ee813e308070240d32bc7779685b3e95c3cbb849f77d2d15e2495ac042a34c35"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/99/34/32",
+   "bytes": 2097152,
+   "sha256": "c035c43024c9d6a1a76f105381c92cd66b0a3e53bb691630f16e781792964078"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/99/34/33",
+   "bytes": 2097152,
+   "sha256": "2db6180bf4ca8b7b7e88d7528cc25394cfcd14bb50ba3f933737ea8d0258aaf3"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/100/32/30",
+   "bytes": 2097152,
+   "sha256": "22f8dc2a7411261c57cd7bf26422391e6b7164d98c126b8e668514ae63fffabb"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/100/34/33",
+   "bytes": 2097152,
+   "sha256": "ab4502792862d25a6c60817b48b14ab47fa14d4d85aa88eab3e1b89619e78892"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/100/35/30",
+   "bytes": 2097152,
+   "sha256": "ef0c3f9298f9acc42304943b4dc8eb827a6607fd55c23b2b12dc596d09cb0616"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/100/35/31",
+   "bytes": 2097152,
+   "sha256": "76ec6fa98aa70a6c9b83869fd7311bf17d055939eae39fddfc95d5fd3a79ea78"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/100/35/32",
+   "bytes": 2097152,
+   "sha256": "708e551b59eb8cce967f36029943018b3fdca1db1a00ab6226712f5c5a9b9c64"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/101/32/30",
+   "bytes": 2097152,
+   "sha256": "d015041a592ca7c5b014173b7a0a7bbecbe00688daa25fe64f2c419c6b8b365d"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/101/34/33",
+   "bytes": 2097152,
+   "sha256": "bf63a816bdc3cd126d63942512aeb302440d49caec5186190c21fc5cd0d84ee9"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/101/35/30",
+   "bytes": 2097152,
+   "sha256": "6a21037a4193f060ef96be24e6c56351714a68f0af3900a9d980533e07f6b035"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/101/35/31",
+   "bytes": 2097152,
+   "sha256": "33a0412f7e8ad25613eb0caead254fb18752c7e26f37da83b27ea631909dab38"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/101/35/32",
+   "bytes": 2097152,
+   "sha256": "5e4917ba1289fe042f69cadd7a110ed89f1c478bf1f7c34cbda1e0619c7d14c8"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/102/31/34",
+   "bytes": 2097152,
+   "sha256": "d49fec316fcf60d854a1d5c5a3a2ef0d0a2efdd74b576ed0470bfff4e5c1f4f5"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/102/32/34",
+   "bytes": 2097152,
+   "sha256": "7bd0b12bfd72387e708e4929b08af1c1bab32b53790a058d3ec4aa798de39277"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/102/33/34",
+   "bytes": 2097152,
+   "sha256": "5c938c1113e6f1cd6dec8f4c886dc2e1f89723033af7fd3de4956e7ee8e8dd76"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/102/34/33",
+   "bytes": 2097152,
+   "sha256": "5303bff17e84eba4528dbb1770d858bb83285d775dac88568908966c4b8628a6"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/102/35/30",
+   "bytes": 2097152,
+   "sha256": "ce6b368fb8c43da421538dee96a5948304f23b1867fa665781f542e586007569"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/102/35/31",
+   "bytes": 2097152,
+   "sha256": "c65376ba86b6b15a2b56abf064630a942f822a13fb54c1db0baf7002a148ff21"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/102/35/32",
+   "bytes": 2097152,
+   "sha256": "3bfd0925b9d4e5461c7582a4404d3383cad491d9693bf8ce5c924b477803eebc"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/103/31/34",
+   "bytes": 2097152,
+   "sha256": "5fa641f1aaa508d700cf5f415099c64c7ee1e215f470f4a6e005b81cfe66a50e"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/103/32/34",
+   "bytes": 2097152,
+   "sha256": "159079b39112f140748dcc385f4b48a31925172cd9deb0dd06ce3ea9c0ad2638"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/103/33/34",
+   "bytes": 2097152,
+   "sha256": "050b7565a3c61d46026276056ece532f7abee2f0a5f9442666b3dd40bafa7006"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/103/34/33",
+   "bytes": 2097152,
+   "sha256": "4bd381766e4e6efdba4167d620bfd61c8daa84d0d408db75fd55bac0d87ffaf1"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/103/35/30",
+   "bytes": 2097152,
+   "sha256": "067467cd278e7c9de6bdb4ee99506fd026b94b47daf469437b6b68754a127f7f"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/103/35/31",
+   "bytes": 2097152,
+   "sha256": "82b943f0d67a5197cc09c4839be12cdbd048bff10ce8d74a21523e708a6c9390"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/103/35/32",
+   "bytes": 2097152,
+   "sha256": "59b3242774e224be061b0511291f81a321c6c3df05c0f10431388f063778e9e6"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/104/31/34",
+   "bytes": 2097152,
+   "sha256": "92156b7c9c861b0e8632dca56e28c7861138853e63fc243023d0b3c27b088da6"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/104/32/30",
+   "bytes": 2097152,
+   "sha256": "5ad388621b1545cc7fc67079ad15c483bce09f2cf6f50357a1f74bebb35fc0ad"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/104/32/34",
+   "bytes": 2097152,
+   "sha256": "2e8af6c32adac178c04eec3bdb9b8bab8f96199c18e7838321c05ba4597b8c5d"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/104/33/34",
+   "bytes": 2097152,
+   "sha256": "f9e7c5655b41ea22149876e8611f4e2226f0cd575c746d6cc86ef444c7f576af"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/104/34/33",
+   "bytes": 2097152,
+   "sha256": "8c4ced098aaa446c5bebba00c872ee4e93213935a9b66bbc118a0ac8a98027c6"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/104/35/30",
+   "bytes": 2097152,
+   "sha256": "3e296ffd904d67a32129a36ba95c50372964532360a98ae791a0b8c1ab73917a"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/104/35/31",
+   "bytes": 2097152,
+   "sha256": "16a44651321fcc4fb083ae32aa743f6d07da4391f68895da22cd2d6333b4812d"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/104/35/32",
+   "bytes": 2097152,
+   "sha256": "20fa771ed661f383169b668ba6b4338d3f3aa4ca5819ede5778f2e70e9e459c9"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/105/31/31",
+   "bytes": 2097152,
+   "sha256": "306d8fa4fdd96dbba70bfdcc39792a406f75fe9ccaf2613280a48e7d5b6f1dc2"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/105/31/34",
+   "bytes": 2097152,
+   "sha256": "220ac5f38835933ebc6ca94a24296b07f5a08386285f8b54fb7f9333d42871f4"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/105/32/30",
+   "bytes": 2097152,
+   "sha256": "73b162ee6b88ebae6bbb3d8740249d42e141f41c31438712537aaf48cd9af946"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/105/32/34",
+   "bytes": 2097152,
+   "sha256": "0a2be040010141c09a7109339fc5a705b24965cbcd81c515c5ff73a2a76286bc"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/105/33/34",
+   "bytes": 2097152,
+   "sha256": "e4ac3d8168007503ff76a89e69a18f4cb6e289ce4d251312787733254bb7c86c"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/105/34/33",
+   "bytes": 2097152,
+   "sha256": "1c280bf7fbac12ce8fde30a34b2b3aa2070d5b45dfd423f5cf00139022ebd65f"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/105/35/30",
+   "bytes": 2097152,
+   "sha256": "fb7b9100519bb3203b08a2d07b34092ffd7427243e10e04d7e7bb253f9ef36e7"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/105/35/31",
+   "bytes": 2097152,
+   "sha256": "735b8669a3c9c7c872ed6d73ec482957f13dd0dd485d4e128044aa52681c8cab"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/105/35/32",
+   "bytes": 2097152,
+   "sha256": "284ec183c0fbf4571c413129e005f2cd5ea1b615adc705dcc6ecdbf36f5dfdb0"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/108/29/32",
+   "bytes": 2097152,
+   "sha256": "dfe974a84cbbd2c741a0eb11da61c1d63cc4d305a5d7984e3f9152265956afeb"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/108/30/32",
+   "bytes": 2097152,
+   "sha256": "663253da9a1cb717d2ade5decd2704be80778240be11943bfa0fbdee767a7d2b"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/108/31/28",
+   "bytes": 2097152,
+   "sha256": "cc9186029dbc5c8f780c1fb074e3ea704f85b883968be5c7f3f005992570ce99"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/108/31/32",
+   "bytes": 2097152,
+   "sha256": "32032bf84bc04d657c9c420d233194f59d2d5ac4f20710e0196e1910ad36612c"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/108/32/31",
+   "bytes": 2097152,
+   "sha256": "dc0cffd7f018271d5b6bf5135b37d7b2124de269c738c0ba3639612c6f3e0e79"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/108/32/32",
+   "bytes": 2097152,
+   "sha256": "8afb4e1019b53fab3384de7c86861bfcea8b5858347e73a1ff894d14afd14b3d"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/108/33/25",
+   "bytes": 2097152,
+   "sha256": "3ecc70702ac4e4ffbb2e27188ee1ffce112616d7819e8bc9bcce1aa39176ddf9"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/108/33/31",
+   "bytes": 2097152,
+   "sha256": "127977caf75f973d73740c29caf3431dc0a32bee2b1892d73972f35a3ed0e127"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/108/34/25",
+   "bytes": 2097152,
+   "sha256": "74dccd8e5e6caee52d40b84fa7a3124dacff3211b7c99f77cc5c31995d3a45d2"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/108/34/30",
+   "bytes": 2097152,
+   "sha256": "126a97883e47d51646da77a4d36e5186fe90d70d382d6379b179376905fe11d8"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/108/35/25",
+   "bytes": 2097152,
+   "sha256": "654800d78657d2f3ed7dc3a82c668ea354d057b3f6c9015a10c749b36f3a9527"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/108/35/29",
+   "bytes": 2097152,
+   "sha256": "9b33495490529cdf7fb08b3df464049e86d336c07dc51510268423457476afae"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/108/36/25",
+   "bytes": 2097152,
+   "sha256": "5cd21eca012d24ea891458d5ff80ea51e1bbf8c1ea6743afa1315299ddf1ef9a"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/108/36/26",
+   "bytes": 2097152,
+   "sha256": "ccbbd9d154ebd1c658978e9c22c9b8a5b728a9ca1fb5667f782831f4949f610f"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/108/36/27",
+   "bytes": 2097152,
+   "sha256": "359319ed3c918757c26a436f4ec02942ac2fde678bf4b519a1cd01a490e8272a"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/108/36/28",
+   "bytes": 2097152,
+   "sha256": "93a447f586eb31b67137dc1c34567eaeaceb77c97ceb9cd99b7ccb0d7f465532"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/109/29/29",
+   "bytes": 2097152,
+   "sha256": "766885cc94bef1c11330c22689534cea48a2d0c7dc0a692302c117798ec482be"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/109/29/32",
+   "bytes": 2097152,
+   "sha256": "0a39a0a886f497715758354a9522b7d1235bf93e18a929cfc92dfdcdbb08cc35"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/109/30/32",
+   "bytes": 2097152,
+   "sha256": "1ce1609341ebc3cca2eb2452f92f368e6872a84dffe963e9b5efce176d68485a"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/109/31/32",
+   "bytes": 2097152,
+   "sha256": "ba4e0f95aae7cd383ae5efcd4d4c93ec4e98e1cd705ed983991a8e95822dd7e6"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/109/32/32",
+   "bytes": 2097152,
+   "sha256": "694cd641569fee3f1ec2a7229026a15200f2bb43376ffc4b394f412fd8221e45"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/109/33/25",
+   "bytes": 2097152,
+   "sha256": "c2d4515389f5ea86fb6a4eadde740c6c86720e5bcf443d482b2886eb9d651d5b"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/109/33/31",
+   "bytes": 2097152,
+   "sha256": "72f04104a3ac97bdf431804e3881659a42b2244980573104726586ced4e5685d"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/109/34/25",
+   "bytes": 2097152,
+   "sha256": "e69cfb1f278d68ed22e1b7d6e83b607df6974729584aae45dca948e5d892a42f"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/109/34/30",
+   "bytes": 2097152,
+   "sha256": "c3b25107556a3c103fe692c5418ed82a77b3c3862fc2c77024a9daeeffc92895"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/109/35/25",
+   "bytes": 2097152,
+   "sha256": "b25fc4aa5207cadd19ed92214b187cd4cf09f2bdee7f4e3e972e1d7ee88e35cd"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/109/35/29",
+   "bytes": 2097152,
+   "sha256": "e76aa39556e3a839af67b866f9531df6c0e4ccb198a02b8e660b523589674218"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/109/36/25",
+   "bytes": 2097152,
+   "sha256": "3292ab972112f97a601ddb3b14c6ff4f5bd69f9ef57ff4c2805edcf8f8186380"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/109/36/26",
+   "bytes": 2097152,
+   "sha256": "bb66ee5c0add565d95c079118c34add0fff7570c30ff83b1a4b8347e9e258ef2"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/109/36/27",
+   "bytes": 2097152,
+   "sha256": "261062ffda5adb7ad3e7c19e716303703f6e5c6518d4fb337c2eae5e3b48e9e2"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/109/36/28",
+   "bytes": 2097152,
+   "sha256": "6866a780fd3c204cf7bbe6b7630a38be978f0985acba81f2edcafcaeb4177ea1"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/110/29/32",
+   "bytes": 2097152,
+   "sha256": "19d36041c2c623c7b28e642fc0c7069054a235d94c2474f4a5130d910a32350e"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/110/30/32",
+   "bytes": 2097152,
+   "sha256": "a0ea5fcd3859c72c8080dcb2c98bca4b2fe2f9d9ca396d582d4e2985e51d31cf"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/110/31/32",
+   "bytes": 2097152,
+   "sha256": "e961200c6fd5edc3d5ee20359f5016762138969478804cad43f2df4f2ae6ed36"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/110/32/25",
+   "bytes": 2097152,
+   "sha256": "b8ecc465a29af31f6a77ff624940a2274df7e49abb391d8bfb236bb802c59027"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/110/32/32",
+   "bytes": 2097152,
+   "sha256": "06b01f7b6ce8778b78fd64c260c70f21a56153fc7ec5e2c10dd6a303d85bcae3"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/110/33/24",
+   "bytes": 2097152,
+   "sha256": "e146d7cb5f2624af81431bbc39123fd131239f9590dcdae9de6e0b3f5f44f3a2"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/110/33/25",
+   "bytes": 2097152,
+   "sha256": "43c9016451f5d277061dd2c1707c36e67106b459915e5f4db03bae3cd02d5939"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/110/33/31",
+   "bytes": 2097152,
+   "sha256": "bba788726ff82eda97bbac32eb6b8378f6b688beb825f6b803f19da995ec4036"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/110/34/24",
+   "bytes": 2097152,
+   "sha256": "cf4fe864012378afacc0591b6b213912f001f3ed463900ed31fa9582d041cd88"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/110/34/25",
+   "bytes": 2097152,
+   "sha256": "54bfb71d895f0bd5606f070967a46f39059494af152263843457c784ff61d832"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/110/34/30",
+   "bytes": 2097152,
+   "sha256": "f42a70ff6e80464bf864d016b34d31dd82f7bfd006e6f1a8548186a2633fb8a0"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/110/35/24",
+   "bytes": 2097152,
+   "sha256": "407fd8138608c8f07362e78bf2a014df0fb8c464b96f308c468a6a5a49156976"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/110/35/25",
+   "bytes": 2097152,
+   "sha256": "aa37eb58b06a116c450b1bb5a0007f7a052175adbbf645617e32b5a5407e2b8b"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/110/35/29",
+   "bytes": 2097152,
+   "sha256": "a22b546acf1ee7dd3d6e5b61a40a8a24028f159fb99bb96b23c2a1505fa7dab4"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/110/36/25",
+   "bytes": 2097152,
+   "sha256": "d25f50511af763219f4fcefd91137d7c9d23198ba90c0b9c10bceaeba55e60aa"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/110/36/26",
+   "bytes": 2097152,
+   "sha256": "8dd45d0265882642fff8726a1eb8df6eeedb9855892219635f00e20b4ed70faa"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/110/36/27",
+   "bytes": 2097152,
+   "sha256": "54c8b9b98e9676d0be63f7bc79e623fdf57be1346905c340d020b44a1eb94f58"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/110/36/28",
+   "bytes": 2097152,
+   "sha256": "32b7c93995b43747c05b910ff6a925e0bd44f99a8eed9ad2fdac7d4af02e9354"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/111/28/32",
+   "bytes": 2097152,
+   "sha256": "7c6ed7825d054de4ca7274f045c76119ebe2d06dc3df865c1eedfb1cae2de53d"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/111/29/32",
+   "bytes": 2097152,
+   "sha256": "514820a260e367d7feafca22fd4ab2de0b0bc512c4c136ab838079bd9e432a41"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/111/30/32",
+   "bytes": 2097152,
+   "sha256": "7677b8ffe8ad60673b2e565cd70f4f6061a717561b391d23d86c1c32a958d272"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/111/31/32",
+   "bytes": 2097152,
+   "sha256": "7d44810f0edc75ef55f77cce04a36840869b32f7dd48abaeab1f569c47a76e15"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/111/32/25",
+   "bytes": 2097152,
+   "sha256": "4f1fd8148f701bc3f968b7ba7483e86a66e7ca98734b4bca3f4bf00df5765956"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/111/32/31",
+   "bytes": 2097152,
+   "sha256": "67fd378bf27021bbb86c2e12640c6f6774206e176a1bf84eec655a1ad8c27e39"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/111/32/32",
+   "bytes": 2097152,
+   "sha256": "707d35ea59043947a5833570571b62dde2718709faaf2e32cc9644891fa9a88b"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/111/33/24",
+   "bytes": 2097152,
+   "sha256": "4c2d631411568efd82d9c08f2b0e73aad3af92c36e77604be9aafa649a8b5cc4"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/111/33/30",
+   "bytes": 2097152,
+   "sha256": "bca9f3033f73aa18ea985f9a653220f401b025882e88648f93ec7ea5e32e4ea9"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/111/33/31",
+   "bytes": 2097152,
+   "sha256": "d318dcee045a22eb2b3579ebb0a187a35499ed5053c784c82ffe22d79c98bba6"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/111/34/24",
+   "bytes": 2097152,
+   "sha256": "cae497a31086d8be43a460a5187480bc2cecd3c49ddb13d9adddcca707beca68"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/111/34/29",
+   "bytes": 2097152,
+   "sha256": "b162d365362936bd23a33714bcb4ab58a98dd7d0d1fd9fde54faf36276a98ac8"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/111/34/30",
+   "bytes": 2097152,
+   "sha256": "c65175fb3af00bdda839c577e489ade4e51ce9c666a8093261f8358b9eeac15e"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/111/35/24",
+   "bytes": 2097152,
+   "sha256": "5a7a54d990a24d06af4cd514d976f56960afa28363d18f1de3d14bbeab93aba0"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/111/35/25",
+   "bytes": 2097152,
+   "sha256": "7f3f8c6c2da2449f5821a2bae97c3e79080c117836590560bf81d478f97d75aa"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/111/35/28",
+   "bytes": 2097152,
+   "sha256": "c78c1d25c73e9f892d640c90c89165b3d567c9fe38dad07350f341cc67717af8"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/111/35/29",
+   "bytes": 2097152,
+   "sha256": "fccf2a3b4fb9db586739a6ee31ae29cae88a07724833f39098ebc62c6affa6f5"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/111/36/25",
+   "bytes": 2097152,
+   "sha256": "9662b5637544d7c3f7bebb6c93d3a5a95c175ff0d818e4eddb099e4aa82130de"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/111/36/26",
+   "bytes": 2097152,
+   "sha256": "b0f3be46a4959f5327be823164bd64c8aef892f4b53c22d1e8df4234790399d8"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/111/36/27",
+   "bytes": 2097152,
+   "sha256": "673e22324b87bea3c11c4835af86e169f129c3dba6f9eb4204a168f3e6b1f1e0"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/111/36/28",
+   "bytes": 2097152,
+   "sha256": "0809f18dc1c3ef215f37826d12e66a1bf6cbb065da1cb9fef6759c9512fe71f9"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/112/28/29",
+   "bytes": 2097152,
+   "sha256": "14deb53d4167a28cc7dbd24eb0225530a9f3027dd407ad1866c4f0402b4af8a9"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/112/28/32",
+   "bytes": 2097152,
+   "sha256": "8fbd4afd4728ee00123387e0dd39ee63ec05f26f3cde1b8e1db882f407125927"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/112/29/28",
+   "bytes": 2097152,
+   "sha256": "f9256f87c6a41d0d01d2678ce84319a1438db0d39979d24dd2dd48ef94995f54"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/112/29/32",
+   "bytes": 2097152,
+   "sha256": "0f8b6b2974c7c067d69c1a850de4467ade3bec54b0776cc7228d27b450c8d045"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/112/30/32",
+   "bytes": 2097152,
+   "sha256": "49d93145b7f16f116f74c2a67ea5a36a6e84225e4a46603d0f65351dacaac5cc"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/112/31/31",
+   "bytes": 2097152,
+   "sha256": "7b1fb8fac328252430730c664e7357843cc3a76cc05514181dc8b6c9305175ba"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/112/31/32",
+   "bytes": 2097152,
+   "sha256": "88ad9b343c967925a34c641d7b59acb79d15065c8250d1afcb9102bb698b66ff"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/112/32/25",
+   "bytes": 2097152,
+   "sha256": "58ca8d1529295fa6e23cdd826c4aea14aae670c2cb515415b1bb0f040f378b5a"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/112/32/30",
+   "bytes": 2097152,
+   "sha256": "7824b678bedbbb0f65ca8f58dcb58313086abd21376536d1cd0f7d6d73f0b6a6"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/112/32/31",
+   "bytes": 2097152,
+   "sha256": "ff4b8b2b63c6eb3f6dbc89571daeb71d4a3287f93e0e9b1fc9dd0bac28051c3a"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/112/33/24",
+   "bytes": 2097152,
+   "sha256": "67366545b2642eeb1ad635850d37a386c2e87f7d03b1b0a07cef0c10f602e39e"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/112/33/29",
+   "bytes": 2097152,
+   "sha256": "6b04127024996664ff6a9d94d4c38586894b401c6815ce6a2347f523d3307a28"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/112/33/30",
+   "bytes": 2097152,
+   "sha256": "6b86220e17a19f64b4aeba465382623ccea217ff1127d3cf077790ef6b2f5c4f"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/112/34/24",
+   "bytes": 2097152,
+   "sha256": "354f6c46752f8b61e46f14f2c0a3521fbd75853161ba0332a1be4522b4655dc9"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/112/34/28",
+   "bytes": 2097152,
+   "sha256": "3a64a09f6820252125c67e7c62f06cc84886696b59a65c52d5af2fdacb3c0b14"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/112/34/29",
+   "bytes": 2097152,
+   "sha256": "b2cd044fb9f8fcb9d0cab3e290a4d7eeab893aa79f0de9933b8f7403cb749c75"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/112/34/30",
+   "bytes": 2097152,
+   "sha256": "defa6df110e637b3abdcd0b08e0a49e85404265f8990fb5106fc6fa9911be2a5"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/112/35/24",
+   "bytes": 2097152,
+   "sha256": "fbd46675f2114f12238e404c7a519ffb9b0449bcb14a41352cd0c8dc75c1c0ac"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/112/35/25",
+   "bytes": 2097152,
+   "sha256": "0638ee6ff4534cdf48f7b5c9e61e477d8b1a7fd3f643f3f5c10570bba807ef6a"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/112/35/26",
+   "bytes": 2097152,
+   "sha256": "6015022322155144045db76b1559cdc6bcad786a9599a72b461a91fc0818f47d"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/112/35/27",
+   "bytes": 2097152,
+   "sha256": "42cb83e9e53cd1f595dcb41a3fd9b893ffaab9c4401c8d24fb0577bb03ff0163"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/112/35/28",
+   "bytes": 2097152,
+   "sha256": "03d0c4282e543af1c04681e51050e8cdbd77cb541398f63e268f1f97edc0a549"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/112/35/29",
+   "bytes": 2097152,
+   "sha256": "418eb2586c5964abc75289ca5f754769d8cde71e7d7c3efebb71706e07ca1b10"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/112/36/25",
+   "bytes": 2097152,
+   "sha256": "fb521b81b30627aee661179c7f1a1ad34353fd088d34eddea8e456954e3b1044"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/112/36/26",
+   "bytes": 2097152,
+   "sha256": "80f714c65fdc9338e27b6b77fef1dbaa74ccfa050ce979b2b1f5383177197683"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/112/36/27",
+   "bytes": 2097152,
+   "sha256": "975cfd0763e3acf8568f5f7cba01d990533dd8f070ce016fa4a1f17dc41dcde2"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/112/36/28",
+   "bytes": 2097152,
+   "sha256": "6be2267df8f2d35bb68f8da8670ddbf5847495262b089749a669cdefb6942124"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/113/28/32",
+   "bytes": 2097152,
+   "sha256": "db790b09b3d809327e292db06a7a3db61291230f26ffaff88366cadeae860ad3"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/113/29/32",
+   "bytes": 2097152,
+   "sha256": "0e70fa2ff015ecd3ba70527eac8925f53d9a29cb4a5c26c8f3cb96d5ef27b952"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/113/30/32",
+   "bytes": 2097152,
+   "sha256": "fcf84951881872bb086e4e2e8657cab3d974998a5182fba6ed88c8f83dc87699"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/113/31/25",
+   "bytes": 2097152,
+   "sha256": "0e1984d8df8456d123acd38ee0618afff1e5950705e6fe3b09fe4829f76df9f1"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/113/31/26",
+   "bytes": 2097152,
+   "sha256": "0f8f8c365115bfba3371309835b509ccd5ae1e9a2aa907fb46ae8b1c52190f27"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/113/31/31",
+   "bytes": 2097152,
+   "sha256": "f4ad584a2e7b164305a5c1ae38e08e0e70507635497f0127874e4bbab4dfba20"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/113/31/32",
+   "bytes": 2097152,
+   "sha256": "83b5423c211b5f6e37b3d3cdee9a370025a807e85ca0e133eb577fee35e7d7ad"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/113/32/24",
+   "bytes": 2097152,
+   "sha256": "f5cdcaf64fe829eab0e8ff76c2664aa45023c2d237598a7d0d62ea0f7be06c7b"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/113/32/25",
+   "bytes": 2097152,
+   "sha256": "2b75b1715da5935e021da428d2407a310fb8e29b380da0afff87ccf6d986c867"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/113/32/30",
+   "bytes": 2097152,
+   "sha256": "8058fac77ae8f2951d969f43d3a72adc0b8c0cc8f0ee9ea7e50318019c4da1b7"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/113/32/31",
+   "bytes": 2097152,
+   "sha256": "c99b62e4dbdb57dffac37f6bae45485e5407d9605ff76ae6f59330538dab0c9c"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/113/33/24",
+   "bytes": 2097152,
+   "sha256": "e6720d91962964d21abd15ce9cd1dfde4db1d0d0e260ea3e606ef712e7f931cf"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/113/33/29",
+   "bytes": 2097152,
+   "sha256": "1e27709c93d4f4eb366c1a3ce32632bad3b7a80c8dd6716270180b77eb1bafd8"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/113/33/30",
+   "bytes": 2097152,
+   "sha256": "48f23d00b9b04944596d75c2743c5dc9758ffd3fdf1b1c105da8977f267e61e1"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/113/34/24",
+   "bytes": 2097152,
+   "sha256": "ab06d1d9137cbe1c0e7270401165f1ea48b50c4b2038f4b3eda7350d2e1b65c0"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/113/34/28",
+   "bytes": 2097152,
+   "sha256": "58c4cb2f89de01cc0a5080cb8c008c693220a31e94579ac618a77558c65241ff"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/113/34/29",
+   "bytes": 2097152,
+   "sha256": "2e130bf92142bed947be1f105041e9e99532b48c5852ef5e12378cc6f38dc11c"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/113/35/24",
+   "bytes": 2097152,
+   "sha256": "fdcd8bf04fdfd2533d8c2382e1070795e4fc05e4cf51ee6c8fe72e49b3ef24c5"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/113/35/25",
+   "bytes": 2097152,
+   "sha256": "d54221afc32b02114d87537e3a7d648c12408e3df0ece22aad0758002cfb1ea3"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/113/35/26",
+   "bytes": 2097152,
+   "sha256": "dc33badf8bf2ac7ab8c393ab5e9c040002f309be28e69904d6623818204784c1"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/113/35/27",
+   "bytes": 2097152,
+   "sha256": "6fce88ca60dd2082d2221178a83ae5bfdb2f7eebaac18cb272a194b64e6d8ce5"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/113/35/28",
+   "bytes": 2097152,
+   "sha256": "8faa70a92e95bb6ba6bef575de9cfe9173fb1ac2a69310f5bbaaa633d86476e3"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/114/28/32",
+   "bytes": 2097152,
+   "sha256": "8889fe2550e4b619b5a1275e74f20c2635560d86b02219e41aeec91abc01b29a"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/114/29/32",
+   "bytes": 2097152,
+   "sha256": "fd92d918dea3701ae305461e53f0a10921039cc05c344faedfb5e708f0e58dd6"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/114/30/31",
+   "bytes": 2097152,
+   "sha256": "f36de0897e8f666d229912f8e6ce01ba7ac8ddf732960c0f87b5c5ed2a63f88b"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/114/30/32",
+   "bytes": 2097152,
+   "sha256": "8d51fdec99019ce5ceba54be19fa49b050a71bc1e304582772ad50e2eaea87d9"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/114/31/24",
+   "bytes": 2097152,
+   "sha256": "19a8395468a06db74e02fbbc484f7736a568da6fc12bf8635d678f8a458a1ed3"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/114/31/25",
+   "bytes": 2097152,
+   "sha256": "e9298d5836c85066e6e8c512358f9bb4f7c7be65a7f4bc9b72df35164671b010"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/114/31/31",
+   "bytes": 2097152,
+   "sha256": "3d7bae18ed38d054c57363047521a6325baece42e53e7903787df7e4a6248698"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/114/31/32",
+   "bytes": 2097152,
+   "sha256": "56e48b993b281a6402a8e8572486b6cfdaa771fb8706a5a849279defe01f210a"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/114/32/24",
+   "bytes": 2097152,
+   "sha256": "bc33b84f494bc8e3b90b1727c214f47e48896994b3b672270ce00231160af8ce"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/114/32/30",
+   "bytes": 2097152,
+   "sha256": "99a611fe126cfcdb5d9ea1be7869e85447c2150674276f643125aafe680e30e5"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/114/32/31",
+   "bytes": 2097152,
+   "sha256": "75191a292d535e67d927aca1e46a45662e7c8807e24681b2b2146f552076d4a3"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/114/33/24",
+   "bytes": 2097152,
+   "sha256": "460141c56f678d7da5eddcddfe3188e444aebbf45a164889be3c1962f2aecfe9"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/114/33/29",
+   "bytes": 2097152,
+   "sha256": "7ae47c60156627cf59a7b7cc0cebc0f604dae35a25b059f6833514f6b394cee1"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/114/33/30",
+   "bytes": 2097152,
+   "sha256": "4cdcb98f5ba3ed454cd12b0dbf18c8cff2d7548a4ca50ea28348e8234380d17c"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/114/34/24",
+   "bytes": 2097152,
+   "sha256": "adadbcd574e22a38ae0cca17b5dcf0d2e65ca7574d0653b7b77942d73e20d082"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/114/34/28",
+   "bytes": 2097152,
+   "sha256": "5b6f59386d5386df47a8db3e58ed1c24b5a76ad2a386a7a7d910e3538a7fdcdc"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/114/34/29",
+   "bytes": 2097152,
+   "sha256": "009ef56f09f30c7255f33caeaf4b7bfd412d28e67085afb4a4eba9bfcce8d4d0"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/114/35/24",
+   "bytes": 2097152,
+   "sha256": "6bb7cfab0195c35186c443589db7453b7e6b6ae880c7f7ae02e20637fc6b775f"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/114/35/25",
+   "bytes": 2097152,
+   "sha256": "0be4695efad16978575c49161b7979f4e5c9f49105b8f10c7f362660b33ddc59"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/114/35/26",
+   "bytes": 2097152,
+   "sha256": "38afe700377321489c47752e0a6cf8540bbcfee56c557e935c3c3d6365c6bfee"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/114/35/27",
+   "bytes": 2097152,
+   "sha256": "547bfcfec92b064b9f4e97a46a95f8cc941da65a158d5a0b6a97484a7bd881d7"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/114/35/28",
+   "bytes": 2097152,
+   "sha256": "d7fe9e431fa293d9c52973e36fdd2b383ccd773c26afa365b62441c118589b16"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/115/28/29",
+   "bytes": 2097152,
+   "sha256": "f59eab380f2c52f6729497149d1d45c972773fc10b10d616fca4383556e14f16"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/115/28/30",
+   "bytes": 2097152,
+   "sha256": "626e58e734ada7f87ab8e572920801bd84e2d3a8fc084905acbe32822b0144e2"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/115/28/31",
+   "bytes": 2097152,
+   "sha256": "80b0e36623fd980172a0589087e9aa92b99087e67a13259247e775fea8105e43"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/115/29/31",
+   "bytes": 2097152,
+   "sha256": "bb8c534d41a293671097c25c7329219872c37159bcf3d3396ff6e052bcb6d1a2"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/115/30/25",
+   "bytes": 2097152,
+   "sha256": "c9bd4629b3dbd00eb17c8452d9533b1249f8ba851333a3352e2c814058aeccbb"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/115/30/31",
+   "bytes": 2097152,
+   "sha256": "7377923f56d1c9e6602e2fb6c780154a90080d9f2ed0c8425d84314f1866712c"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/115/31/24",
+   "bytes": 2097152,
+   "sha256": "8cf0a87066f4e56881e4d02b47841bd2899db8947925e1b2c9aef5d25ff1a26d"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/115/31/30",
+   "bytes": 2097152,
+   "sha256": "0759c0093de981b2e774f8e7a84199554141258d85745657ed5f9b8cc198e69d"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/115/31/31",
+   "bytes": 2097152,
+   "sha256": "5a97e2fcec37fdb45196db5dd264bc721235bc6dc4d2f62ffd33e37332e1f25c"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/115/32/23",
+   "bytes": 2097152,
+   "sha256": "b3d8ad0a64faed2b6bd6f05516dacdd6c38b5c0d4974647f4181abf8ffd45413"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/115/32/29",
+   "bytes": 2097152,
+   "sha256": "1c2a51ad1fb6b0295f6c3653eb0973995d461e08a53a311c40df692fc22156f7"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/115/32/30",
+   "bytes": 2097152,
+   "sha256": "e854c36c8da721edb94bf2b988f5ff774c9102162886710f28c7cbac0f003a0a"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/115/32/31",
+   "bytes": 2097152,
+   "sha256": "e4c00c671c29d41c6c7f1d2fb63c098169cefe5c370a72fd9c042581e5d5d08d"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/115/33/23",
+   "bytes": 2097152,
+   "sha256": "5c0f8ff937756a8f5f9bf0343a1642a9be51122759fd6ff0321db11e33ad9e87"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/115/33/29",
+   "bytes": 2097152,
+   "sha256": "eba74b1329f0333733faba2343daea8be205f2b515db01bcdc49bdbb59b92d3e"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/115/33/30",
+   "bytes": 2097152,
+   "sha256": "d0bbc49b8d32f8d9139817465232ff31f45fbae1efff370c2657524ffc833f3f"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/115/34/23",
+   "bytes": 2097152,
+   "sha256": "dd0e10349793fa1639fbf7c85e7eb58294124925ad46ea603a22f4f174ded969"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/115/34/24",
+   "bytes": 2097152,
+   "sha256": "b91bf5a7e453bb170d309152e8b606dbfe0fd2c4a8db0d6a5a8c8cc85777dd73"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/115/34/28",
+   "bytes": 2097152,
+   "sha256": "754718f9d53d04b48888dc7e127334177197a62d6868a8917289716c211fe395"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/115/34/29",
+   "bytes": 2097152,
+   "sha256": "1596ec6616e84dad1566ebf6b4a39d5525dd9c2275b915f7d3d723485d3d13d1"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/115/35/24",
+   "bytes": 2097152,
+   "sha256": "c7fafe3379b249503ceebdf9f14683d0c9a4efcce185ea7f19cec86e5d1407d6"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/115/35/25",
+   "bytes": 2097152,
+   "sha256": "c2f21ffb385c7451af100db4964685c69cc57d2b4887f381be78f9eed3158a04"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/115/35/26",
+   "bytes": 2097152,
+   "sha256": "51ceeb0d2f7093c3f8f2be93d8584c29baedf227930d68814b4ac96fd78b7276"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/115/35/27",
+   "bytes": 2097152,
+   "sha256": "e7666b85f02938534baca67f5435600ae72e73f7d618e973de9603a3f152d4ac"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/116/27/31",
+   "bytes": 2097152,
+   "sha256": "95b59b8a3e85baa0eb99cfd7f4f78ac6edcb92173c6e8a2123b0f248ccede5d4"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/116/28/31",
+   "bytes": 2097152,
+   "sha256": "85ed8641e4b002d35578527e9278735a8710b59aa67cdcc666e63b30972c94af"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/116/29/31",
+   "bytes": 2097152,
+   "sha256": "200986a937d6ea2aa35887131bf252e74f6fe6903b0e526b92e0e4d22fa1020d"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/116/30/25",
+   "bytes": 2097152,
+   "sha256": "1e555af11e27ad0edb917025f5cd1dd3102865783ab200e5991bbe79cce6c6d3"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/116/30/30",
+   "bytes": 2097152,
+   "sha256": "af1aed19427cbe603a411f7727aa72e1517baf499b6bcec208cf82a45527ee76"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/116/30/31",
+   "bytes": 2097152,
+   "sha256": "27836fdb3853f93c9cf772a9fcfff4e542b297d8635099311975dd39a42c0d17"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/116/31/24",
+   "bytes": 2097152,
+   "sha256": "abcc5394209dc34b79d63651bf3bd317c68d616a3df93f03155174ad3f05b511"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/116/31/30",
+   "bytes": 2097152,
+   "sha256": "ffe797b9fb3088abab91c30cce732f090c2cfbb55384ea035fae26738c5b8004"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/116/32/23",
+   "bytes": 2097152,
+   "sha256": "1e9c43ca2c3b9ea0ec27424fc3a5ae0e9f2a3bd10df6b5ad89e75e9e51daabc1"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/116/32/29",
+   "bytes": 2097152,
+   "sha256": "01e3cd2693f803828be0fe355411fc145aea5fc9f03520af67d9cc4dc3460b71"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/116/32/30",
+   "bytes": 2097152,
+   "sha256": "e83f44c1fd4fcd632c307076fa088964b14af77aee1d38bb977966de061a42b7"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/116/33/23",
+   "bytes": 2097152,
+   "sha256": "90bdd7734dae1ba501c0dce7f93f6415fd9873a190185b4c7650f3e353422110"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/116/33/28",
+   "bytes": 2097152,
+   "sha256": "c7dc8a1762d0624ebecde344fa8c74fa8663ad26f9131674a459f01c18eeb2a4"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/116/33/29",
+   "bytes": 2097152,
+   "sha256": "92dc8fd0337dee8579ce23fff66fa1820ce09df6f1ab5507e5cc305c13489b93"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/116/34/23",
+   "bytes": 2097152,
+   "sha256": "0a1d6448f19872447104be6bdc9fadc4e2ede2180be0d587de3330a448286bac"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/116/34/24",
+   "bytes": 2097152,
+   "sha256": "595e6b9745fe26758d659fe349570906c79c2f0b724ed136d6b8e9e7aabeb183"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/116/34/25",
+   "bytes": 2097152,
+   "sha256": "922be5f8ffaf7ccae2a0e74c08da485576dde09e5e87ff08384af2a20bc42dcf"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/116/34/26",
+   "bytes": 2097152,
+   "sha256": "b71aadfbfa5e2a12d6a8388a522d59af2998e349bed5d93a7c1f1a308bfd6d0f"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/116/34/27",
+   "bytes": 2097152,
+   "sha256": "f1f6df210e8fc6f71840616878472547a61dcd1bf603ca930ff0e787f984994c"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/116/34/28",
+   "bytes": 2097152,
+   "sha256": "677c3e3d6abc0329c6e83613babb5423063dbc87aceba3600f1ff664bd770257"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/117/27/31",
+   "bytes": 2097152,
+   "sha256": "3eec81640422d121c2a93296a704ecc8e782072a1d3a3d4c78bf44253b28da80"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/117/28/27",
+   "bytes": 2097152,
+   "sha256": "b2bac250e2160c1e9b5603e417c60346bef2acf0c9e376a04a4af12dc4402f23"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/117/28/31",
+   "bytes": 2097152,
+   "sha256": "7eb8fbab3330ce749b9327eb0ebe3753ccbf68b736780b25e9c431adddf07816"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/117/29/31",
+   "bytes": 2097152,
+   "sha256": "afef60eeb45b740fc90b5ae799841a77de297d8a6d5c4bd329907562c229f46d"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/117/30/24",
+   "bytes": 2097152,
+   "sha256": "24ba28b8d68fdbd4d7724963fd8870d3dac77371ee314ae73a6b48b37be7d1f2"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/117/30/25",
+   "bytes": 2097152,
+   "sha256": "d6f098720deba498739618fbcd88751b9456ce50f9a328b0288faa4efd74f5bb"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/117/30/30",
+   "bytes": 2097152,
+   "sha256": "1bc271cceb2d83635df1c0ce080d6b70a8be03b51420a57a2a1427d8ba7effc6"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/117/30/31",
+   "bytes": 2097152,
+   "sha256": "12ec3da69411bf328263a59f6c7c4f7caca7fe43d443ab2cbf64d6ae563000ef"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/117/31/24",
+   "bytes": 2097152,
+   "sha256": "24e5f06659f6185e462b642be8d82bf8ad383a5735861d911d688206d5beba44"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/117/31/29",
+   "bytes": 2097152,
+   "sha256": "11cdd031e1d0f380a68ee0aee40d5f8ae2957b8f72200e4a9039a6e5b41e379f"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/117/31/30",
+   "bytes": 2097152,
+   "sha256": "4a0aed27afa128f96f4ad326617820be993694a55a613688473434c533f5dc7c"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/117/32/23",
+   "bytes": 2097152,
+   "sha256": "bd7ec2f9f20fb43f50d77d72bc71b93728efb44f0fdef9cac5d7130b193ef3e3"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/117/32/28",
+   "bytes": 2097152,
+   "sha256": "f40b982fc8fc24242d97ef8ae238e2d02a3c09b013287024afb5c43992442a55"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/117/32/29",
+   "bytes": 2097152,
+   "sha256": "e18f626c3305d644396b7f23553b9b4b33db0cce2eedc4979760d6759e1f003a"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/117/33/23",
+   "bytes": 2097152,
+   "sha256": "579ef17e0211e1402e5a41c30e4a719d21544ebce99d955879528021b92f0b48"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/117/33/27",
+   "bytes": 2097152,
+   "sha256": "0d784596445ff86514a54ba878ade57281c1838ec234bfc7083bffe6f63713eb"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/117/33/28",
+   "bytes": 2097152,
+   "sha256": "699f63d0b2828c3a91dc99689f291ced692d2162d1a4644090556fa6917f8bf9"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/117/34/23",
+   "bytes": 2097152,
+   "sha256": "6fecb4e8891ac2e2ec298d004794f495143d0f3ffb21af75c336f85a767597a2"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/117/34/24",
+   "bytes": 2097152,
+   "sha256": "bebb05b670835443cf2fbc69b9e58165786c80d5c324e213756a7336b86c3929"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/117/34/25",
+   "bytes": 2097152,
+   "sha256": "aa747f60da24b6fcec6119e5a5279f5540da30ee0a46fb94eebf44d86ae57a43"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/117/34/26",
+   "bytes": 2097152,
+   "sha256": "f5f589837f158ef5e5ce93b5a345a7530f9d9617445b34e51da4263557ed77bd"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/117/34/27",
+   "bytes": 2097152,
+   "sha256": "1556cb73a61be6f60b22659ac88aff9d63e23654b312b07496490cb96ef35eeb"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/118/27/31",
+   "bytes": 2097152,
+   "sha256": "0ddf50de89ad7bcda021b81ad45735c83b0cc58ed3e790bcab4361b6b085b66b"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/118/28/31",
+   "bytes": 2097152,
+   "sha256": "52cd300bcf705ccee3182125baf36f301278934c0f1dede7b31b2b7ecc67ad1b"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/118/29/25",
+   "bytes": 2097152,
+   "sha256": "d6a5d7ccdbee4bfa70e8f53736de7a28141888ef81af1ca8d838770276488fd7"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/118/29/31",
+   "bytes": 2097152,
+   "sha256": "f414212455752331583b428465b61c9da420d80b92cb6590e8b698fb09122460"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/118/30/24",
+   "bytes": 2097152,
+   "sha256": "2a17aa37f68f110a9d8fc1915b236e54e1c93f4f0c6cd24808235ddc125bb81e"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/118/30/30",
+   "bytes": 2097152,
+   "sha256": "b5f6cd006d94cc525e849404bbef83106b4c3d4ca23857f5a7b5992955e0a371"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/118/30/31",
+   "bytes": 2097152,
+   "sha256": "b05e6e2bb2e38a7ab2c78a7cb4058df9fcfc127757c303c7ca46b131d22ca223"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/118/31/23",
+   "bytes": 2097152,
+   "sha256": "c6c9f1801ffd914313cd5018817aaef666e71b96e48f3b5f91f23206c6fd5ff5"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/118/31/29",
+   "bytes": 2097152,
+   "sha256": "dc5afe815c7ac15fdab311a3df4bcd28a725b2c73831fc6bd050d3f84f765a1a"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/118/31/30",
+   "bytes": 2097152,
+   "sha256": "ece9918e7772e5ace821c6c2d9033a951e2970dc13ce9f80d99859b6ac88cd26"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/118/32/23",
+   "bytes": 2097152,
+   "sha256": "768544547e8a92bcc3b1c9a9ddc4f531f772685fef226e0e3491bb1f24a28b15"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/118/32/28",
+   "bytes": 2097152,
+   "sha256": "0b7e0049ccc3e4499c7da1fc4b88ad4398a0b01d280cf7c8cf3b3f9a25e45a32"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/118/32/29",
+   "bytes": 2097152,
+   "sha256": "678b3e08380d27a19af27d471eaa01b927e69af60f4181e1beda0d9ab844b651"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/118/33/23",
+   "bytes": 2097152,
+   "sha256": "0caa29ef56a9f4b4fa675f621e0951d368c099fa7d930c8ea74cb2f9c398fbbf"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/118/33/24",
+   "bytes": 2097152,
+   "sha256": "480ba44cce61d3af750d5b6a8f7ce0755f0d8a95172c8b8c795e961bde7b589e"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/118/33/25",
+   "bytes": 2097152,
+   "sha256": "ea5c5ae44412b7a13d62aae809d8af0965c3c11c4c17a7d58ba9c66cf8ff5085"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/118/33/26",
+   "bytes": 2097152,
+   "sha256": "50f4c7894b9b0b149b1b2d42177509d597137817b993c635c350b1bb7ec0f670"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/118/33/27",
+   "bytes": 2097152,
+   "sha256": "ed0ec212436d7fc454e15c7bf0aab28a17035ca57ffea8e8d8d60c5700e77064"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/118/33/28",
+   "bytes": 2097152,
+   "sha256": "5499fe5b1b70b3fe0776749e35862d7269a0f843e1d6c497d722c56c24fd7c45"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/118/34/24",
+   "bytes": 2097152,
+   "sha256": "fb0a4e9a2327a27b00583064211c7485c8fea74ed36b5710a01a90452e1fb784"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/118/34/25",
+   "bytes": 2097152,
+   "sha256": "070f6dbbd228efb02bab0ad4890860be24bd7c7adde78223d29220964f5824ec"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/118/34/26",
+   "bytes": 2097152,
+   "sha256": "93823153db74a816481a3a9729e52a3910b744b164536ac9a136d5dbf6401978"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/118/34/27",
+   "bytes": 2097152,
+   "sha256": "d4bd28adfff01a0ade9c2f735ba775b2f5ffccb734c52f74516aa7e8aade76fa"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/119/28/31",
+   "bytes": 2097152,
+   "sha256": "d7ab55902fb3dde6234a6a17cff9bfaa6c23658dc285d5b9595d1fb007ba06e6"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/119/29/25",
+   "bytes": 2097152,
+   "sha256": "fd1029bba7233db6120cc4c14012a6e95c59b020cff4d4acb0d4da3300ca0e10"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/119/29/31",
+   "bytes": 2097152,
+   "sha256": "7889fd8f15baa30b2f927311e6d3ff6602eedccfec9f38ec0fe44a97399b5269"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/119/30/24",
+   "bytes": 2097152,
+   "sha256": "39886154bfdff9f5bc0c09a3620b817d4f6e88caede50cec217d0890838a9edd"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/119/30/30",
+   "bytes": 2097152,
+   "sha256": "bd0f7f223f8e39af8c5170c6a66310dae156de5b8d3a30fdfece6f968354d699"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/119/30/31",
+   "bytes": 2097152,
+   "sha256": "52ce310ed60ba4303e0cd2e3575bc3eb308337508236ad599739f9ae60f514a0"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/119/31/22",
+   "bytes": 2097152,
+   "sha256": "5e4fe2697e8362214749c5768ba8150a15c91cf8d706398597f08c76a967e80c"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/119/31/23",
+   "bytes": 2097152,
+   "sha256": "d6667c559d4422b61046516711f64c7fd1d297189d3de611a781a4be1cfbf858"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/119/31/29",
+   "bytes": 2097152,
+   "sha256": "e3d7305b61fdcca10375460ba857b82756fdacd5d0b52a7edb80a085664c0f97"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/119/31/30",
+   "bytes": 2097152,
+   "sha256": "3663759e1b6a0a364cc397f5c0051027722347f484b1bba12a1e0d7d1643cb3e"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/119/32/22",
+   "bytes": 2097152,
+   "sha256": "8469a669560a8c41880576f962056ffd6417fc0fffc2659c54327b488e85d80e"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/119/32/23",
+   "bytes": 2097152,
+   "sha256": "48f814108add58258e0d6874be90e53154ffeecad9c933797ff1f2f2557e903e"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/119/32/28",
+   "bytes": 2097152,
+   "sha256": "cf5cf73a47598114efb71961c1d345fdd289321c95709c3211778d400cd17d0e"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/119/32/29",
+   "bytes": 2097152,
+   "sha256": "56d618092530d74a43056345496b48745939bd6355ecc5b28a3cd6e3115226bc"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/119/33/22",
+   "bytes": 2097152,
+   "sha256": "eebd63f2779484ea1064fb36f82fa230a9e7a70449f3846c9c22c9eda0886cc1"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/119/33/23",
+   "bytes": 2097152,
+   "sha256": "32cac2100d5cb3bc96d4542b781f90249a1b829acb68cf3a746981dd182f5ba2"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/119/33/26",
+   "bytes": 2097152,
+   "sha256": "046c84dc7e485496c9f275c6a9d231de3f63d1cb6bd30643aed7c07090483e0d"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/119/33/27",
+   "bytes": 2097152,
+   "sha256": "abe4e53a9fcc3eb1fef015641a212744e60d7af0b871544e2b6087d302e04da6"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/119/33/28",
+   "bytes": 2097152,
+   "sha256": "a44f8d7f8ebce3e7d1a4250f86d538c71f134c55e045e008ade63cfde0c88d86"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/120/27/30",
+   "bytes": 2097152,
+   "sha256": "3f5d8ec629ddf986e1c20f7442a110cff389ba1f5c1357f7af21ea01480cdbdc"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/120/28/25",
+   "bytes": 2097152,
+   "sha256": "06602411ab696f0da6bb23f6c2bd2f9260d54025736a37dca724103d3e65fbf0"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/120/28/30",
+   "bytes": 2097152,
+   "sha256": "d7262631176f4d475602e4cdde09f92cd3fbb96537ea59bc9b128f2d5ad3365a"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/120/29/25",
+   "bytes": 2097152,
+   "sha256": "4d9320ae27e457007dacea5fa1cc2878ca9c1e751878765841454dc0d1fdc05d"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/120/29/30",
+   "bytes": 2097152,
+   "sha256": "5b85f6778e56db6d886ce43a0d0890f3791f72291fb9c51191bb6a66ba4dc007"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/120/30/24",
+   "bytes": 2097152,
+   "sha256": "4f38c47a27a5e6e57929b08964a6e580542646796a0664d847d86715702d4b1e"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/120/30/29",
+   "bytes": 2097152,
+   "sha256": "6cd6155e2f9972310e270bddad6895cb1e0da31a9703568d633e8d16f3cfc91b"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/120/30/30",
+   "bytes": 2097152,
+   "sha256": "1ba291c6c5dd2d148f5075b42367140550246a7fd17821a7fb6b6a11c02ddfdf"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/120/31/22",
+   "bytes": 2097152,
+   "sha256": "b1c2e294a57d9b5a3ebac377772e57e3fec2a3fefdb624de579257fab0184713"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/120/31/28",
+   "bytes": 2097152,
+   "sha256": "978bea140972d794b54faabd22677f7c5ddf865fe82f82a54c16d9a257501b97"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/120/31/29",
+   "bytes": 2097152,
+   "sha256": "c211bb4c789e0b2e416417239d2b68d77344f48169e8059a38ee1746f667b269"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/120/32/22",
+   "bytes": 2097152,
+   "sha256": "8f11279eccd1c53773c41c83f4d73873e3d9e3e61de9473b7e6e5faeb9148475"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/120/32/27",
+   "bytes": 2097152,
+   "sha256": "83b5982c6848fbb00809e21007080df1498218ee1d231fa5fed334aef6dfac7a"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/120/32/28",
+   "bytes": 2097152,
+   "sha256": "e33696bc2a4531be1c667445052729aa44fce57eb5566ec6fe2f97816f56121c"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/120/33/22",
+   "bytes": 2097152,
+   "sha256": "33ee9498f8886371c0b115962c16d1f2475b348c4f6068a498bcca2d06666a84"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/120/33/26",
+   "bytes": 2097152,
+   "sha256": "596d8a8193bfa96ac6340592243be348e67e8f6c53aac8807a231044d31f68c5"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/120/33/27",
+   "bytes": 2097152,
+   "sha256": "ec5b3d1f11f724e86c9ea52070e073fc06b985869b31b1f20e741597239a61c9"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/121/27/29",
+   "bytes": 2097152,
+   "sha256": "e257ab5354a85203ad1258582e232c24ed5a001283600da41aa4fa75e2633518"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/121/27/30",
+   "bytes": 2097152,
+   "sha256": "1560182de3623b765d446a3424ab7fce1b42fe997034280d75a6f33baeb742ec"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/121/28/25",
+   "bytes": 2097152,
+   "sha256": "9dcf1a63c4c61f7a88f45d5e54916034b6cec575f6c28346f4891d495672e3a3"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/121/28/30",
+   "bytes": 2097152,
+   "sha256": "3a8fcbd04c80a035f2dce0ceca30820b65319a2a2a9b58477426179f08d85cb0"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/121/29/25",
+   "bytes": 2097152,
+   "sha256": "cc626548cda69c7a5c08bed80e8e332a13499f8877f0086ba8bddc1668b2ad07"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/121/29/30",
+   "bytes": 2097152,
+   "sha256": "e434763e5f2e3003bb565f449c328d326fcfd9b7475758156be4932d3619c75f"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/121/30/24",
+   "bytes": 2097152,
+   "sha256": "e6deb33143313da1c3e5310c8ad9d423fb3f676ccb2f6e20a4ae967861145f04"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/121/30/29",
+   "bytes": 2097152,
+   "sha256": "3ba1a7f7e16aabb080e3a3447a877b4e6878b4ba19ab9c1b9fc84ccd4d6374b8"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/121/30/30",
+   "bytes": 2097152,
+   "sha256": "39cc25350445b1985374093bd87e829f8830e9fedc838839fdb843d7aa009311"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/121/31/22",
+   "bytes": 2097152,
+   "sha256": "99949109b604319d29770f0a9148365e0445069930585fd7d8f487405589bc54"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/121/31/28",
+   "bytes": 2097152,
+   "sha256": "076572c4b20fbb0f23f703f6b91e943fd6fd607133c2c16dd6880faa58b1bf3d"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/121/31/29",
+   "bytes": 2097152,
+   "sha256": "a3b9637f1fe4267e5b96ed4537cb8c18d08adf703153c08bef459d4c0232fa02"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/121/32/22",
+   "bytes": 2097152,
+   "sha256": "845173637d8d2ec02f815d0b3665658288fde64e939dfbed5ff90cc613a9ec0f"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/121/32/27",
+   "bytes": 2097152,
+   "sha256": "0e9a619f8e491f4245b4e317bf875a15997477beb1b690d23a3662d083a615ff"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/121/32/28",
+   "bytes": 2097152,
+   "sha256": "599e1f8763ec0f6222d29d907ddc3b86b743f58e5e6856b2b36d83447a3622b0"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/121/33/22",
+   "bytes": 2097152,
+   "sha256": "494366d7afd3475fd1ff536daef829183b3b9be5dd90f63f7e169487c8c06ec0"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/121/33/26",
+   "bytes": 2097152,
+   "sha256": "7aac56ecb7d4c45a61566a36281132cecbe75375f451167eaff18a621bebb562"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/121/33/27",
+   "bytes": 2097152,
+   "sha256": "fbcf4c64f13a33dc039387ebb92d37e87aa3faf1fadd89a0540c6abd19b028f3"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/122/27/27",
+   "bytes": 2097152,
+   "sha256": "ece958372dfc2205475a8e0edc83b44d9e4ed65247b9384315ad3df617f9cb59"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/122/27/28",
+   "bytes": 2097152,
+   "sha256": "609e5ab3e7d87bda6bfe6b5161148e546a4cf3ba1f121d676464d1776d9fdba8"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/122/27/29",
+   "bytes": 2097152,
+   "sha256": "04dca1d4f609570ee5dd86fb61b12967911d5bde49ddd725f4cf7af0d12d73bb"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/122/28/25",
+   "bytes": 2097152,
+   "sha256": "7e270e7067b79de6931129859dbc80ce4a37eacbe2a14cc40bcb2d5745bdd088"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/122/28/29",
+   "bytes": 2097152,
+   "sha256": "52d349af97046ae2c6b7c855f8eabceb0a5dbe6cdc2efa36e644e49c48b7cb02"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/122/29/25",
+   "bytes": 2097152,
+   "sha256": "0faa58f64e6be9baf472fb8582b4ff9b8fc059ca970d22d98b1c5ff399ba47b5"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/122/29/29",
+   "bytes": 2097152,
+   "sha256": "2445806a8ad421f83673f72d6db07afe7ba5bba4c49caa4628c7292cca07e0dc"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/122/30/24",
+   "bytes": 2097152,
+   "sha256": "a760cd7e14bba043476c03b44d35a0efa216f90435f3c66e07ce457e02154f7b"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/122/30/28",
+   "bytes": 2097152,
+   "sha256": "50bd28efb52959ac3400719e861786053f24700460685d9d0e4ff4f5afa02275"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/122/30/29",
+   "bytes": 2097152,
+   "sha256": "46fe3bbb322d73cc39823445302fae5ab444de468c2003ac32800c2c49cdcb40"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/122/31/22",
+   "bytes": 2097152,
+   "sha256": "130a4cc07faeb5aece3688a3d63b32e4a318fe470e79c2d600a42e5bf24f9eb5"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/122/31/23",
+   "bytes": 2097152,
+   "sha256": "430384c706112756b7641ce7441429ad61fef3679671c1ac77023ec496d159ce"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/122/31/28",
+   "bytes": 2097152,
+   "sha256": "de758ebd53fc06af52819491e9e8a61c7082dac4a78fe0c57b3cce8db06d620e"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/122/31/29",
+   "bytes": 2097152,
+   "sha256": "d55fc5ce28f480181ee51457945d2c814f49d9b516e9f64c95877d415bb16339"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/122/32/22",
+   "bytes": 2097152,
+   "sha256": "12d27573e24def6d9a9c5960d2819453a9d2ac9034466a8cf3cb074c8ddbbd30"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/122/32/23",
+   "bytes": 2097152,
+   "sha256": "01e70c696b511e42f77fe4b2824f9a028c5ce3a08eaec0e6f3e6d38676c52aa8"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/122/32/27",
+   "bytes": 2097152,
+   "sha256": "d9ea12844f0446c8b04c63aad57c2627f369d56c88a8e9198e576ac3cd83ca0a"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/122/32/28",
+   "bytes": 2097152,
+   "sha256": "a2d4ca481f37c2612de8cb3fa7c9d37fe9fd42d177750926ec740f6300fd6513"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/122/33/22",
+   "bytes": 2097152,
+   "sha256": "d5f326badfc7315ae7b27f5d8e73d477b82e70dd4388a2b21a171955a64efa80"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/122/33/23",
+   "bytes": 2097152,
+   "sha256": "77153e5e839805ed408074e90cfe40be8931f6b2175b0579299d1865c0c46eba"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/122/33/24",
+   "bytes": 2097152,
+   "sha256": "e02b2ec23fbb5de597d77ea7874a07558965f2a99ab85075025799e9de554c93"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/122/33/25",
+   "bytes": 2097152,
+   "sha256": "846d503fd5f2a7472a21e011fa6bde4a10053676a82a0cbb74c3ccfd2df2c2d7"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/122/33/26",
+   "bytes": 2097152,
+   "sha256": "fc0edb23f170a1f2f63aa3f3f5572ccb4b85d02e4b941c1782c3481bc685e558"
+  },
+  {
+   "key": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/122/33/27",
+   "bytes": 2097152,
+   "sha256": "9409a768d19aaf29baea1147e077a4e1e210fb8157942dfcd3d8a8097eb948fd"
+  }
+ ]
+}

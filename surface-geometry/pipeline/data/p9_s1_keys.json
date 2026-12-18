@@ -1,0 +1,64 @@
+{
+  "segments": [
+    {
+      "segment": "20250925161630-auto_grown_20250925161630635",
+      "jpg": "PHerc0814/segments/20250925161630-auto_grown_20250925161630635/ink-detection/downsampled/PHerc0814-20250925161630-9.362um-1.2m-113keV-volume-20250804134230-20261019111505-reader-v3-tile384-stride192-ds8.jpg",
+      "mesh": "PHerc0814/segments/20250925161630-auto_grown_20250925161630635/mesh/20250925161630-on-20250804134230-9.362um.tifxyz/"
+    },
+    {
+      "segment": "20250925182632-auto_grown_20250925182632715",
+      "jpg": "PHerc0814/segments/20250925182632-auto_grown_20250925182632715/ink-detection/downsampled/PHerc0814-20250925182632-9.362um-1.2m-113keV-volume-20250804134230-20261019111505-reader-v3-tile384-stride192-ds8.jpg",
+      "mesh": "PHerc0814/segments/20250925182632-auto_grown_20250925182632715/mesh/20250925182632-on-20250804134230-9.362um.tifxyz/"
+    },
+    {
+      "segment": "20250925204843-auto_grown_20250925204843950",
+      "jpg": "PHerc0814/segments/20250925204843-auto_grown_20250925204843950/ink-detection/downsampled/PHerc0814-20250925204843-9.362um-1.2m-113keV-volume-20250804134230-20261019111505-reader-v3-tile384-stride192-ds8.jpg",
+      "mesh": "PHerc0814/segments/20250925204843-auto_grown_20250925204843950/mesh/20250925204843-on-20250804134230-9.362um.tifxyz/"
+    },
+    {
+      "segment": "20250925212701-auto_grown_20250925212701145",
+      "jpg": "PHerc0814/segments/20250925212701-auto_grown_20250925212701145/ink-detection/downsampled/PHerc0814-20250925212701-9.362um-1.2m-113keV-volume-20250804134230-20261019111505-reader-v3-tile384-stride192-ds8.jpg",
+      "mesh": "PHerc0814/segments/20250925212701-auto_grown_20250925212701145/mesh/20250925212701-on-20250804134230-9.362um.tifxyz/"
+    },
+    {
+      "segment": "20250925222237-auto_grown_20250925222237459",
+      "jpg": "PHerc0814/segments/20250925222237-auto_grown_20250925222237459/ink-detection/downsampled/PHerc0814-20250925222237-9.362um-1.2m-113keV-volume-20250804134230-20261019111505-reader-v3-tile384-stride192-ds8.jpg",
+      "mesh": "PHerc0814/segments/20250925222237-auto_grown_20250925222237459/mesh/20250925222237-on-20250804134230-9.362um.tifxyz/"
+    },
+    {
+      "segment": "20250926051122-auto_grown_20250926051122829",
+      "jpg": "PHerc0814/segments/20250926051122-auto_grown_20250926051122829/ink-detection/downsampled/PHerc0814-20250926051122-9.362um-1.2m-113keV-volume-20250804134230-20261019111505-reader-v3-tile384-stride192-ds8.jpg",
+      "mesh": "PHerc0814/segments/20250926051122-auto_grown_20250926051122829/mesh/20250926051122-on-20250804134230-9.362um.tifxyz/"
+    },
+    {
+      "segment": "20250926165636-auto_trace_20250926165636789",
+      "jpg": "PHerc0814/segments/20250926165636-auto_trace_20250926165636789/ink-detection/downsampled/PHerc0814-20250926165636-9.362um-1.2m-113keV-volume-20250804134230-20261019111505-reader-v3-tile384-stride192-ds8.jpg",
+      "mesh": "PHerc0814/segments/20250926165636-auto_trace_20250926165636789/mesh/20250926165636-on-20250804134230-9.362um.tifxyz/"
+    },
+    {
+      "segment": "20250926203608-auto_grown_20250926203608932",
+      "jpg": "PHerc0814/segments/20250926203608-auto_grown_20250926203608932/ink-detection/downsampled/PHerc0814-20250926203608-9.362um-1.2m-113keV-volume-20250804134230-20261019111505-reader-v3-tile384-stride192-ds8.jpg",
+      "mesh": "PHerc0814/segments/20250926203608-auto_grown_20250926203608932/mesh/20250926203608-on-20250804134230-9.362um.tifxyz/"
+    },
+    {
+      "segment": "20250928235953-auto_grown_20250928235953722",
+      "jpg": "PHerc0814/segments/20250928235953-auto_grown_20250928235953722/ink-detection/downsampled/PHerc0814-20250928235953-9.362um-1.2m-113keV-volume-20250804134230-20261019111505-reader-v3-tile384-stride192-ds8.jpg",
+      "mesh": "PHerc0814/segments/20250928235953-auto_grown_20250928235953722/mesh/20250928235953-on-20250804134230-9.362um.tifxyz/"
+    },
+    {
+      "segment": "20250929040153-auto_grown_20250929040153260",
+      "jpg": "PHerc0814/segments/20250929040153-auto_grown_20250929040153260/ink-detection/downsampled/PHerc0814-20250929040153-9.362um-1.2m-113keV-volume-20250804134230-20261019111505-reader-v3-tile384-stride192-ds8.jpg",
+      "mesh": "PHerc0814/segments/20250929040153-auto_grown_20250929040153260/mesh/20250929040153-on-20250804134230-9.362um.tifxyz/"
+    },
+    {
+      "segment": "20250930083742-auto_grown_20250930083742882",
+      "jpg": "PHerc0814/segments/20250930083742-auto_grown_20250930083742882/ink-detection/downsampled/PHerc0814-20250930083742-9.362um-1.2m-113keV-volume-20250804134230-20261019111505-reader-v3-tile384-stride192-ds8.jpg",
+      "mesh": "PHerc0814/segments/20250930083742-auto_grown_20250930083742882/mesh/20250930083742-on-20250804134230-9.362um.tifxyz/"
+    },
+    {
+      "segment": "20251001060526-auto_grown_20251001060526760",
+      "jpg": "PHerc0814/segments/20251001060526-auto_grown_20251001060526760/ink-detection/downsampled/PHerc0814-20251001060526-9.362um-1.2m-113keV-volume-20250804134230-20261019111505-reader-v3-tile384-stride192-ds8.jpg",
+      "mesh": "PHerc0814/segments/20251001060526-auto_grown_20251001060526760/mesh/20251001060526-on-20250804134230-9.362um.tifxyz/"
+    }
+  ]
+}

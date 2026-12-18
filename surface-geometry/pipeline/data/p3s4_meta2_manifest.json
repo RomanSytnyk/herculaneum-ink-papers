@@ -1,0 +1,40 @@
+{
+ "bucket": "https://vesuvius-challenge-open-data.s3.amazonaws.com",
+ "objects": [
+  {
+   "key": "PHerc0841/segments/20260220213127-w00/ink-labels/2.403um-volume-20260319124803/20260918/inklabels.zarr/0/c/0/0",
+   "bytes": 63141,
+   "sha256": "ff35237379ec79eacb51db27cbfbb9fab984ae4e32d921fa7de932d8d4599226"
+  },
+  {
+   "key": "PHerc0841/segments/20260220213127-w00/ink-labels/2.403um-volume-20260319124803/20260918/supervision.zarr/0/c/0/0",
+   "bytes": 58715,
+   "sha256": "e994d6094be98da9a8bf5bba39ed07f07bafcc36c77890b6a7d192c01f603831"
+  },
+  {
+   "key": "PHerc0841/segments/20260220213127-w00/ink-labels/2.403um-volume-20260319124803/20260918/validation.zarr/0/c/0/0",
+   "bytes": 179532,
+   "sha256": "bc2adb08def6bc24e18052580e2fb31171430c8a1c0e2e80932cede61d131a65"
+  },
+  {
+   "key": "PHerc0841/segments/20260220213127-w00/ink-labels/2.403um-volume-20260319124803/20260918/inklabels.zarr/0/zarr.json",
+   "bytes": 1218,
+   "sha256": "6c02f94b2296bfbd2825890892e42db656550dff3f57763b3f475304f8432479"
+  },
+  {
+   "key": "PHerc0841/segments/20260220213127-w00/ink-labels/2.403um-volume-20260319124803/20260918/supervision.zarr/0/zarr.json",
+   "bytes": 1218,
+   "sha256": "6c02f94b2296bfbd2825890892e42db656550dff3f57763b3f475304f8432479"
+  },
+  {
+   "key": "PHerc0841/segments/20260220213127-w00/ink-labels/2.403um-volume-20260319124803/20260918/validation.zarr/0/zarr.json",
+   "bytes": 1218,
+   "sha256": "6c02f94b2296bfbd2825890892e42db656550dff3f57763b3f475304f8432479"
+  },
+  {
+   "key": "PHerc0841/segments/20260220213127-w00/ink-detection/downsampled/PHerc0841-20260220213127-2.403um-0.22m-77keV-volume-20260319124803-20260417190342-new_canon_autoresearch_recipe-tile256-stride128-ds8.jpg",
+   "bytes": 301594,
+   "sha256": "4934b7df48067b36c8e2857a36fcd38e2a531b150b5332d6a375a3a1495baf2c"
+  }
+ ]
+}

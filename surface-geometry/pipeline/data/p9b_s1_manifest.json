@@ -1,0 +1,210 @@
+{
+ "bucket": "https://vesuvius-challenge-open-data.s3.amazonaws.com",
+ "objects": [
+  {
+   "key": "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr/0/.zarray",
+   "bytes": 239,
+   "sha256": "562679cffc09a94b7342a38c37e49f433a4dfa6e3c93b7599dbeaec791186a35"
+  },
+  {
+   "key": "PHerc0139/segments/20250831000000-w040_2025083102/ink-labels/9.362um-volume-20250728140407/20260918/inklabels.zarr/zarr.json",
+   "bytes": 2618,
+   "sha256": "2aea1edb5bd9702e785f296642a1979a044828bcb76cd4616a0ff30506db5890"
+  },
+  {
+   "key": "PHerc0139/segments/20250831000000-w040_2025083102/ink-labels/9.362um-volume-20250728140407/20260918/inklabels.zarr/0/zarr.json",
+   "bytes": 1214,
+   "sha256": "724aa32644816de2ca221f371fade896ec44ec6796797887e0d9e35f84b35818"
+  },
+  {
+   "key": "PHerc0139/segments/20250831000000-w040_2025083102/ink-labels/9.362um-volume-20250728140407/20260918/supervision.zarr/zarr.json",
+   "bytes": 2632,
+   "sha256": "664f09446443924aa35c360a1518869011e5a78d0b9c112bbe53d54afed33257"
+  },
+  {
+   "key": "PHerc0139/segments/20250831000000-w040_2025083102/ink-labels/9.362um-volume-20250728140407/20260918/supervision.zarr/0/zarr.json",
+   "bytes": 1214,
+   "sha256": "724aa32644816de2ca221f371fade896ec44ec6796797887e0d9e35f84b35818"
+  },
+  {
+   "key": "PHerc0139/segments/20260108000000-w041_2026010816/ink-labels/9.362um-volume-20250728140407/20260918/inklabels.zarr/zarr.json",
+   "bytes": 2618,
+   "sha256": "e29da2842ed38f33393192c81afa645b795fc88a9e3a7b6ff2d978b5e54e72b1"
+  },
+  {
+   "key": "PHerc0139/segments/20260108000000-w041_2026010816/ink-labels/9.362um-volume-20250728140407/20260918/inklabels.zarr/0/zarr.json",
+   "bytes": 1214,
+   "sha256": "a968c1d2c01f45da242f4869c9f32250c9214723d850a734ae74733c0ae2d4ed"
+  },
+  {
+   "key": "PHerc0139/segments/20260108000000-w041_2026010816/ink-labels/9.362um-volume-20250728140407/20260918/supervision.zarr/zarr.json",
+   "bytes": 2632,
+   "sha256": "e0cd4a15ffe5c6e1c355d62e89e8903e69d70ee73e2c27e940c91c2c4e220293"
+  },
+  {
+   "key": "PHerc0139/segments/20260108000000-w041_2026010816/ink-labels/9.362um-volume-20250728140407/20260918/supervision.zarr/0/zarr.json",
+   "bytes": 1214,
+   "sha256": "a968c1d2c01f45da242f4869c9f32250c9214723d850a734ae74733c0ae2d4ed"
+  },
+  {
+   "key": "PHerc0139/segments/20260115000000-w044_2026011522/ink-labels/9.362um-volume-20250728140407/20260918/inklabels.zarr/zarr.json",
+   "bytes": 2618,
+   "sha256": "6c348be9962535cd0847cd2c85875ed045d405ab1d189946e1d303813acb4770"
+  },
+  {
+   "key": "PHerc0139/segments/20260115000000-w044_2026011522/ink-labels/9.362um-volume-20250728140407/20260918/inklabels.zarr/0/zarr.json",
+   "bytes": 1214,
+   "sha256": "87ac9a46cad229d47330cbd18ae91c70866db044f2edf0e4d2e82314b3d79d4d"
+  },
+  {
+   "key": "PHerc0139/segments/20260115000000-w044_2026011522/ink-labels/9.362um-volume-20250728140407/20260918/supervision.zarr/zarr.json",
+   "bytes": 2632,
+   "sha256": "697c6fd75be5ef11d00384b57a9055c9c30a561530616d6fb567854110d1df9c"
+  },
+  {
+   "key": "PHerc0139/segments/20260115000000-w044_2026011522/ink-labels/9.362um-volume-20250728140407/20260918/supervision.zarr/0/zarr.json",
+   "bytes": 1214,
+   "sha256": "87ac9a46cad229d47330cbd18ae91c70866db044f2edf0e4d2e82314b3d79d4d"
+  },
+  {
+   "key": "PHerc0139/segments/20260302000000-w039_2026030210/ink-labels/9.362um-volume-20250728140407/20260918/inklabels.zarr/zarr.json",
+   "bytes": 2618,
+   "sha256": "b4a1a34695f4d693108b7445fa104013339e2c015019e9dd089f6938fb2540c6"
+  },
+  {
+   "key": "PHerc0139/segments/20260302000000-w039_2026030210/ink-labels/9.362um-volume-20250728140407/20260918/inklabels.zarr/0/zarr.json",
+   "bytes": 1214,
+   "sha256": "85ee35d518ac4404e926a6868c24013a88adc2d80349b45594142236c5203bff"
+  },
+  {
+   "key": "PHerc0139/segments/20260302000000-w039_2026030210/ink-labels/9.362um-volume-20250728140407/20260918/supervision.zarr/zarr.json",
+   "bytes": 2632,
+   "sha256": "1117a35444d4129e1f607fd688b5a8817d5674a05f751d716b00dd0562d06cf9"
+  },
+  {
+   "key": "PHerc0139/segments/20260302000000-w039_2026030210/ink-labels/9.362um-volume-20250728140407/20260918/supervision.zarr/0/zarr.json",
+   "bytes": 1214,
+   "sha256": "85ee35d518ac4404e926a6868c24013a88adc2d80349b45594142236c5203bff"
+  },
+  {
+   "key": "PHerc0139/segments/20260317000000-w035_2026031718/ink-labels/9.362um-volume-20250728140407/20260918/inklabels.zarr/zarr.json",
+   "bytes": 2618,
+   "sha256": "b3908d86adc336d4f99b9d2b557b1e58d949cee37ab15abd91cf8d0400d52c94"
+  },
+  {
+   "key": "PHerc0139/segments/20260317000000-w035_2026031718/ink-labels/9.362um-volume-20250728140407/20260918/inklabels.zarr/0/zarr.json",
+   "bytes": 1214,
+   "sha256": "8fd210540303a70023b4513aedef242df8d453644abd5c1812deddebc6761b0c"
+  },
+  {
+   "key": "PHerc0139/segments/20260317000000-w035_2026031718/ink-labels/9.362um-volume-20250728140407/20260918/supervision.zarr/zarr.json",
+   "bytes": 2632,
+   "sha256": "e9607db0c8c952f12f64d90f4a7a2b46a8ab677459d60f7ca0abbd01f4ef8d74"
+  },
+  {
+   "key": "PHerc0139/segments/20260317000000-w035_2026031718/ink-labels/9.362um-volume-20250728140407/20260918/supervision.zarr/0/zarr.json",
+   "bytes": 1214,
+   "sha256": "8fd210540303a70023b4513aedef242df8d453644abd5c1812deddebc6761b0c"
+  },
+  {
+   "key": "PHerc0139/segments/20250831000000-w040_2025083102/mesh/20250831000000-on-20250728140407-9.362um.tifxyz/x.tif",
+   "bytes": 510854,
+   "sha256": "4cc50b835663e35f00accd7e12b2e2eea2f1ac8c60c140601974752105128573"
+  },
+  {
+   "key": "PHerc0139/segments/20250831000000-w040_2025083102/mesh/20250831000000-on-20250728140407-9.362um.tifxyz/y.tif",
+   "bytes": 510854,
+   "sha256": "45ed92a905f13752fc027fe857b2cd8ce0505bf64a0f9ebd3d7ea7ab27f802a5"
+  },
+  {
+   "key": "PHerc0139/segments/20250831000000-w040_2025083102/mesh/20250831000000-on-20250728140407-9.362um.tifxyz/z.tif",
+   "bytes": 510854,
+   "sha256": "aafc0207e6713280e1dd50863976998225ab911a3c4a528ff3add21b10f9a755"
+  },
+  {
+   "key": "PHerc0139/segments/20250831000000-w040_2025083102/mesh/20250831000000-on-20250728140407-9.362um.tifxyz/meta.json",
+   "bytes": 419,
+   "sha256": "477f6a6f120fd5c612a103d76d1a9b09a18d2121242f7324474eadd592bfcc56"
+  },
+  {
+   "key": "PHerc0139/segments/20260108000000-w041_2026010816/mesh/20260108000000-on-20250728140407-9.362um.tifxyz/x.tif",
+   "bytes": 497374,
+   "sha256": "47828814454f2ddc35dc92096d6a5b97e86d847953307fbb791a022bc0eb9159"
+  },
+  {
+   "key": "PHerc0139/segments/20260108000000-w041_2026010816/mesh/20260108000000-on-20250728140407-9.362um.tifxyz/y.tif",
+   "bytes": 497374,
+   "sha256": "f3cbc41a0f49817a09d14f1eb8ce886201a93d00d32da40c9a2116a30c9eb46a"
+  },
+  {
+   "key": "PHerc0139/segments/20260108000000-w041_2026010816/mesh/20260108000000-on-20250728140407-9.362um.tifxyz/z.tif",
+   "bytes": 497374,
+   "sha256": "c959ea891a675ed0e617354fdf09d475c40fa36a814d8acbd596565241d11a16"
+  },
+  {
+   "key": "PHerc0139/segments/20260108000000-w041_2026010816/mesh/20260108000000-on-20250728140407-9.362um.tifxyz/meta.json",
+   "bytes": 413,
+   "sha256": "b58cab96f265b0309b3d2e495fd51cd5ce47fa8b42a94422d1f13a9a5005c0a5"
+  },
+  {
+   "key": "PHerc0139/segments/20260115000000-w044_2026011522/mesh/20260115000000-on-20250728140407-9.362um.tifxyz/x.tif",
+   "bytes": 492998,
+   "sha256": "d2f87c47ec14d042511b485c1cc56e014256f0fcedd008e442971ce6c7b166e2"
+  },
+  {
+   "key": "PHerc0139/segments/20260115000000-w044_2026011522/mesh/20260115000000-on-20250728140407-9.362um.tifxyz/y.tif",
+   "bytes": 492998,
+   "sha256": "1db5cd79aa264c8eb787f41d5c0d0a37e0843de9219f4279fd92d4f453f8401e"
+  },
+  {
+   "key": "PHerc0139/segments/20260115000000-w044_2026011522/mesh/20260115000000-on-20250728140407-9.362um.tifxyz/z.tif",
+   "bytes": 492998,
+   "sha256": "8a8132efcbf0d92178f450e6aae750811ed49257c8f5ac17dd25826f5e33c82f"
+  },
+  {
+   "key": "PHerc0139/segments/20260115000000-w044_2026011522/mesh/20260115000000-on-20250728140407-9.362um.tifxyz/meta.json",
+   "bytes": 419,
+   "sha256": "f14ee5f9e633d222cb6548b57726faf7afa24d045be8859873f6813a579ee4cd"
+  },
+  {
+   "key": "PHerc0139/segments/20260302000000-w039_2026030210/mesh/20260302000000-on-20250728140407-9.362um.tifxyz/x.tif",
+   "bytes": 660966,
+   "sha256": "b1915cd9722f5da1842f2e8fe25e002736f66221e5ddc0644921d21f25ba894b"
+  },
+  {
+   "key": "PHerc0139/segments/20260302000000-w039_2026030210/mesh/20260302000000-on-20250728140407-9.362um.tifxyz/y.tif",
+   "bytes": 660966,
+   "sha256": "2435bf0ef1d04f74997b9be2bf19fd351f7657dcb6770df68400f212af4bd466"
+  },
+  {
+   "key": "PHerc0139/segments/20260302000000-w039_2026030210/mesh/20260302000000-on-20250728140407-9.362um.tifxyz/z.tif",
+   "bytes": 660966,
+   "sha256": "48cdea7956f6474cdf1d506a21cfd12af7ae5f3f7ee1a3a8052e879a34e0e0d1"
+  },
+  {
+   "key": "PHerc0139/segments/20260302000000-w039_2026030210/mesh/20260302000000-on-20250728140407-9.362um.tifxyz/meta.json",
+   "bytes": 419,
+   "sha256": "cb39ff500098a2d745b23058af8e0123fa079065870e010efff74800945426df"
+  },
+  {
+   "key": "PHerc0139/segments/20260317000000-w035_2026031718/mesh/20260317000000-on-20250728140407-9.362um.tifxyz/x.tif",
+   "bytes": 305102,
+   "sha256": "d827a5d2e51035c91da74b5fba4fea55c9df9d8f58c6ec7f534d6012ee2f7b69"
+  },
+  {
+   "key": "PHerc0139/segments/20260317000000-w035_2026031718/mesh/20260317000000-on-20250728140407-9.362um.tifxyz/y.tif",
+   "bytes": 305102,
+   "sha256": "41f1df324572b68450f4da92dcd4598844f602982f1965e5bea67e6de080d664"
+  },
+  {
+   "key": "PHerc0139/segments/20260317000000-w035_2026031718/mesh/20260317000000-on-20250728140407-9.362um.tifxyz/z.tif",
+   "bytes": 305102,
+   "sha256": "b61f8bbcd9cb538f43cd72678fd4d38a25cc1643daa4bcfdd7f2e9954f9a1e81"
+  },
+  {
+   "key": "PHerc0139/segments/20260317000000-w035_2026031718/mesh/20260317000000-on-20250728140407-9.362um.tifxyz/meta.json",
+   "bytes": 415,
+   "sha256": "11752e63185cc6bc8842cf6f4d7aef84a7e3ec7b0b4eb5c10bf99842e7cd8dda"
+  }
+ ]
+}

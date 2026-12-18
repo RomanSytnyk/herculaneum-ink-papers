@@ -1,0 +1,5 @@
+field,index,dice,distance_um,touches_edge,clears_dice_and_edge
+first_crop,1,0.6990561471,208.1393621257,False,False
+first_crop,2,0.7765602552,199.9993540328,True,False
+second_crop,2,0.8787373840,84.7059703309,True,False
+second_crop,3,0.7166523404,237.1176541969,False,False

@@ -1,0 +1,7 @@
+level,segment,n_choices,least_shared,disjoint
+exact,w058,154,0,78
+exact,w060,8,6,0
+same_edges,w058,1394,0,788
+same_edges,w060,312,4,0
+within_one_edge,w058,1394,0,788
+within_one_edge,w060,1396,4,0

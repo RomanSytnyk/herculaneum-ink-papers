@@ -1,0 +1,18 @@
+{
+  "scroll": "PHerc0841",
+  "segment": "w00",
+  "bounds_y0_x0_y1_x1": [
+    478,
+    3372,
+    878,
+    3792
+  ],
+  "pixels": 168000,
+  "written": 148213,
+  "display_limits": [
+    89,
+    213
+  ],
+  "score_sha256": "92fd53d5550c30a40d6f4e9bc2f384b56e80e81552a77cced5ac0bfa63144ff4",
+  "mask_sha256": "3003ea787b0aa037f2a2c9ae606f63281abe8e7770ab63f6a9127303145bcea8"
+}

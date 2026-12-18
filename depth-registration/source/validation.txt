@@ -1,0 +1,68 @@
+18 December 2026. CPU, using the original local object files.
+
+python3 -I -B source/calibrate.py OBJECTS
+coarse 845 blocks verified and assembled, 12482336 usable CT profiles
+Calibration nu 318 axis records. Coefficients and threshold match.
+Calibration nu2 240 axis records. Coefficients and threshold match.
+
+python3 -I -B source/replay.py OBJECTS fitted
+Read and checked optical field eta (3617, 5369)
+Read and checked optical field iota_tau (5352, 7105)
+Read and checked optical field nu (3622, 5365)
+Read and checked optical field nu2 (3628, 4499)
+coarse 845 blocks verified and assembled, 12482336 usable CT profiles
+Synthetic error, µm A 0.4449771737986852
+{'scan': 'coarse', 'case': 'A', 'field': 'eta', 'r': 0.27357656293325255, 'best_control': 0.07905475001469915, 'patches': 5, 'hits': 3}
+{'scan': 'coarse', 'case': 'A', 'field': 'iota_tau', 'r': 0.3289407141230312, 'best_control': 0.008249276007399243, 'patches': 9, 'hits': 1}
+{'scan': 'coarse', 'case': 'A', 'field': 'nu', 'r': 0.5714936643402949, 'best_control': 0.07870936164653541, 'patches': 8, 'hits': 7}
+{'scan': 'coarse', 'case': 'A', 'field': 'nu2', 'r': 0.5761973258692552, 'best_control': 0.045762976589783975, 'patches': 8, 'hits': 7}
+Synthetic error, µm B 0.5571781125336241
+{'scan': 'coarse', 'case': 'B', 'field': 'eta', 'r': 0.07828835247819838, 'best_control': 0.14445166193831, 'patches': 2, 'hits': 1}
+{'scan': 'coarse', 'case': 'B', 'field': 'iota_tau', 'r': 0.15589397884843795, 'best_control': 0.050259527965752, 'patches': 4, 'hits': 0}
+{'scan': 'coarse', 'case': 'B', 'field': 'nu', 'r': 0.0439624807295779, 'best_control': -0.01491586552371729, 'patches': 0, 'hits': 0}
+{'scan': 'coarse', 'case': 'B', 'field': 'nu2', 'r': -0.01289053627572072, 'best_control': 0.07900348599461518, 'patches': 1, 'hits': 0}
+Synthetic error, µm C 0.4446806114933465
+{'scan': 'coarse', 'case': 'C', 'field': 'eta', 'r': 0.06930877451966086, 'best_control': 0.1509230497871618, 'patches': 2, 'hits': 1}
+{'scan': 'coarse', 'case': 'C', 'field': 'iota_tau', 'r': 0.15711477854534467, 'best_control': 0.048704759167092486, 'patches': 4, 'hits': 0}
+{'scan': 'coarse', 'case': 'C', 'field': 'nu', 'r': 0.04648125459249999, 'best_control': -0.017141976124013882, 'patches': 0, 'hits': 0}
+{'scan': 'coarse', 'case': 'C', 'field': 'nu2', 'r': -0.017029586150101417, 'best_control': 0.06681840859415891, 'patches': 1, 'hits': 0}
+PASS. Flat and step profiles, zero effect, independent outer generation
+profiles 250 accepted 220
+profiles 500 accepted 423
+profiles 750 accepted 631
+profiles 1000 accepted 769
+profiles 1250 accepted 945
+coarse: verified selection, curves and all nine settings 1305 1303 985 max error 0.0
+fine 283 blocks verified and assembled, 3857013 usable CT profiles
+{'scan': 'fine', 'case': 'A', 'field': 'eta', 'r': 0.2146706416696202, 'best_control': 0.10139347291327183, 'patches': 16, 'hits': 3}
+{'scan': 'fine', 'case': 'A', 'field': 'iota_tau', 'r': 0.34743243176406424, 'best_control': 0.020489941354355695, 'patches': 30, 'hits': 5}
+{'scan': 'fine', 'case': 'A', 'field': 'nu', 'r': 0.5992532540278227, 'best_control': 0.11020417023558197, 'patches': 16, 'hits': 9}
+{'scan': 'fine', 'case': 'A', 'field': 'nu2', 'r': 0.5146408181447296, 'best_control': 0.05469717957752538, 'patches': 12, 'hits': 10}
+{'scan': 'fine', 'case': 'B', 'field': 'eta', 'r': -0.0013050035435259967, 'best_control': 0.060888542997975914, 'patches': 4, 'hits': 3}
+{'scan': 'fine', 'case': 'B', 'field': 'iota_tau', 'r': 0.199793699935769, 'best_control': -0.0058747313320126286, 'patches': 10, 'hits': 1}
+{'scan': 'fine', 'case': 'B', 'field': 'nu', 'r': -0.08852835639854995, 'best_control': 0.07160828568427888, 'patches': 4, 'hits': 1}
+{'scan': 'fine', 'case': 'B', 'field': 'nu2', 'r': 0.09424693233485137, 'best_control': 0.0419257089553174, 'patches': 3, 'hits': 1}
+{'scan': 'fine', 'case': 'C', 'field': 'eta', 'r': -0.0021828594238404555, 'best_control': 0.06275314405050027, 'patches': 4, 'hits': 3}
+{'scan': 'fine', 'case': 'C', 'field': 'iota_tau', 'r': 0.19545683493789065, 'best_control': -0.007623965753619656, 'patches': 10, 'hits': 1}
+{'scan': 'fine', 'case': 'C', 'field': 'nu', 'r': -0.05714268094412389, 'best_control': 0.10770915034587909, 'patches': 4, 'hits': 1}
+{'scan': 'fine', 'case': 'C', 'field': 'nu2', 'r': 0.09860387613354266, 'best_control': 0.027622849608651856, 'patches': 3, 'hits': 1}
+mid 287 blocks verified and assembled, 3881202 usable CT profiles
+{'scan': 'mid', 'case': 'A', 'field': 'eta', 'r': 0.2894065918816321, 'best_control': 0.07965052137263483, 'patches': 16, 'hits': 5}
+{'scan': 'mid', 'case': 'A', 'field': 'iota_tau', 'r': 0.4031899478480014, 'best_control': 0.02591198368226871, 'patches': 30, 'hits': 4}
+{'scan': 'mid', 'case': 'A', 'field': 'nu', 'r': 0.6168010767340061, 'best_control': 0.12101282194350968, 'patches': 16, 'hits': 9}
+{'scan': 'mid', 'case': 'A', 'field': 'nu2', 'r': 0.5157401100848721, 'best_control': 0.0367206478001451, 'patches': 12, 'hits': 8}
+{'scan': 'mid', 'case': 'B', 'field': 'eta', 'r': 0.011841856285469224, 'best_control': 0.05379817647609415, 'patches': 4, 'hits': 3}
+{'scan': 'mid', 'case': 'B', 'field': 'iota_tau', 'r': 0.11550572615908662, 'best_control': 0.098308656727678, 'patches': 10, 'hits': 0}
+{'scan': 'mid', 'case': 'B', 'field': 'nu', 'r': 0.06710661469612578, 'best_control': 0.029063405314667695, 'patches': 4, 'hits': 1}
+{'scan': 'mid', 'case': 'B', 'field': 'nu2', 'r': 0.09072866655919846, 'best_control': 0.026044573091424186, 'patches': 3, 'hits': 1}
+{'scan': 'mid', 'case': 'C', 'field': 'eta', 'r': 0.010052343667411302, 'best_control': 0.05595628767442007, 'patches': 4, 'hits': 3}
+{'scan': 'mid', 'case': 'C', 'field': 'iota_tau', 'r': 0.11464754618177105, 'best_control': 0.09315093225592827, 'patches': 10, 'hits': 0}
+{'scan': 'mid', 'case': 'C', 'field': 'nu', 'r': 0.06002810673431639, 'best_control': 0.054339645610618305, 'patches': 4, 'hits': 1}
+{'scan': 'mid', 'case': 'C', 'field': 'nu2', 'r': 0.09417990084365255, 'best_control': 0.011655672126123296, 'patches': 3, 'hits': 1}
+Source checks passed.
+
+python3 -I -B source/strips.py OBJECTS check_strips
+coarse 845 blocks verified and assembled, 12482336 usable CT profiles
+mid 287 blocks verified and assembled, 3881202 usable CT profiles
+fine 283 blocks verified and assembled, 3857013 usable CT profiles
+All three direct-edge controls and four paired conditions matched the stored profiles.

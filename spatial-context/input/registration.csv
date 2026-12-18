@@ -1,0 +1,5 @@
+field,index,contour,relief,common,distance_um,touches_edge
+first_crop,1,16699,16357,11554,208.13936212574777,False
+first_crop,2,41819,40315,31891,199.99935403280733,True
+second_crop,2,36877,36938,32432,84.70597033089481,True
+second_crop,3,39870,36912,27513,237.1176541968583,False
