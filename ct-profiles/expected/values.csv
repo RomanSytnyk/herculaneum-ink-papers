@@ -1,0 +1,43 @@
+name,printed
+above_001,"139,882"
+above_005,"6,484"
+blosc_reduction,15.3% with Blosc
+changed,"517,096 of 720,976"
+export_native,3.747 s
+export_python,25.488 s
+fill_reduction,13.5% less time
+flat_gains,"27,023, 19,021 and 18,583"
+flat_tiles,13 of 48 tiles
+fresh_mib,"1,752 MiB"
+gain_alone,0.082%
+gain_profiles,2.4% higher
+gain_samples,1.8%
+mae,0.00342
+mae_0800,from 0.00625 to 0.00598
+mae_w00,from 0.0268 to 0.0352
+mae_w060,from 0.0335 to 0.0512
+max_error,maximum of 0.130
+mean_change,0.00697
+mirror_excluded,24 profiles
+native_python,0.00000763
+native_speedup,8.52 times faster
+nonzero_fill,"65,574"
+pair,56 profiles together
+raw_reduction,24.2% with uncompressed
+refresh_mib,250 MiB
+refresh_speedup,1.45-fold
+refresh_time,2.584 s
+reloads,all 178 restored pairs in 96 simulated outages
+restored,"179,277 profiles"
+restored_auc,0.885 and 0.787
+samples_inside_absent,"16,824,423"
+samples_observed,"94,171,875"
+samples_outside,"414,902"
+samples_samples,"111,411,200"
+scroll_reduction,7.6%
+sparse_overcount,83 profiles
+stress,"663,917"
+ties,in 88 outages
+tiles,42 of 400 tiles
+w00_fill,210.9 ms
+w00_vc,206.8 ms

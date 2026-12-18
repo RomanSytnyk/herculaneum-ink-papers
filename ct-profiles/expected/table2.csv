@@ -1,0 +1,3 @@
+Eight benchmark windows,2.463 s,2.129 s,1.975 s
+"Three further windows, uncompressed",0.612 s,0.464 s,0.416 s
+"Three further windows, Blosc Zstd",0.906 s,0.767 s,0.739 s

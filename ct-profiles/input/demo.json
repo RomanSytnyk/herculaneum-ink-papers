@@ -1,0 +1,10 @@
+{
+  "source": "demo/README.md and demo/test_demo.py in CT Profiles 2.1.0",
+  "profiles": 170,
+  "modes": {
+    "mirror": {"complete": 63, "samples": 1882},
+    "sparse": {"complete": 170, "samples": 2890},
+    "inventory": {"complete": 87, "samples": 2002}
+  },
+  "pair_joint_gain": 56
+}

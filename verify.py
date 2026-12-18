@@ -1,6 +1,6 @@
 """Run the three numerical checks offline.
 
-With --papers DIR, where DIR holds Ink_CT/Ink_CT.md, Depth/Depth_Focused.md and Spatial/Spatial.md,
+With --papers DIR, where DIR holds Ink_CT/Ink_CT.md, Depth/Depth_Focused.md, Spatial/Spatial.md and CT_Profiles/CT_Profiles.md,
 the printed tables in the papers are compared as well.
 """
 import argparse
@@ -59,7 +59,8 @@ def ink_tables(paper, results):
 
 FOLDERS = {'depth-registration': 'Depth/Depth_Focused.md',
            'surface-geometry': 'Ink_CT/Ink_CT.md',
-           'spatial-context': 'Spatial/Spatial.md'}
+           'spatial-context': 'Spatial/Spatial.md',
+           'ct-profiles': 'CT_Profiles/CT_Profiles.md'}
 
 
 def check(out, papers=None):
@@ -72,9 +73,9 @@ def check(out, papers=None):
         if papers and name == 'surface-geometry':
             ink_tables(papers/paper,out/name)
     n = len(list(out.glob('*/*.csv')))+len(list(out.glob('depth-registration/*/*.csv')))
-    if n != 48:
-        raise ValueError(f'Expected 48 output tables and found {n}.')
-    print(f'\nPASS. Three numerical checks and {n} output tables.')
+    if n != 54:
+        raise ValueError(f'Expected 54 output tables and found {n}.')
+    print(f'\nPASS. Four numerical checks and {n} output tables.')
 
 
 if __name__ == '__main__':
