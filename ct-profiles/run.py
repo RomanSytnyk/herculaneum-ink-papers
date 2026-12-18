@@ -45,10 +45,19 @@ def n(x):
     return f'{x:,}'
 
 
+def auc(ink, p):
+    """Pairwise ROC AUC with half credit for ties."""
+    from bisect import bisect_left, bisect_right
+    pos = [v for v, k in zip(p, ink) if k]
+    neg = sorted(v for v, k in zip(p, ink) if not k)
+    return sum(bisect_left(neg, v) + bisect_right(neg, v) for v in pos) / (2 * len(pos) * len(neg))
+
+
 def compute():
     sampling, timing, export = table('sampling'), table('timing'), table('export')
     pairs, holdout = table('pairs'), table('holdout')
     require((len(sampling), len(timing), len(export), len(pairs), len(holdout)) == (8, 48, 16, 96, 12), 'row counts')
+    require(len(table('label_points')) == 354, 'label points')
     partial = json.loads((IN / 'partial.json').read_text(encoding='utf-8'))
     results = json.loads((IN / 'results.json').read_text(encoding='utf-8'))
     magnitude = json.loads((IN / 'magnitude.json').read_text(encoding='utf-8'))
@@ -140,11 +149,18 @@ def compute():
     values['flat_tiles'] = f"{sum(g['tiles'] for g in gains)} of {3 * 16} tiles"
 
     out['table5'] = []
+    points = table('label_points')
     for k in ('w00', 'w060'):
+        sel = [r for r in points if r['field'] == k]
+        ink = [r['ink'] == '1' for r in sel]
+        cols = ('p_two_dimensional', 'p_per_depth', 'p_restored')
+        aucs = [auc(ink, [float(r[c]) for r in sel]) for c in cols]
+        briers = [sum((float(r[c]) - y) ** 2 for r, y in zip(sel, ink)) / len(sel) for c in cols]
         lab = results[k]['labels']
-        out['table5'].append([names[k], f"{lab['ink']} / {lab['no_ink']}"] +
-                             [f"{lab['auc'][m]:.4f}" for m in ('stock', 'masked', 'reference')] +
-                             [f"{lab['brier'][m]:.4f}" for m in ('stock', 'masked', 'reference')])
+        require((len(sel), sum(ink)) == (lab['n'], lab['ink']), 'label counts')
+        require(all(abs(a - lab['auc'][m]) < 1e-12 for a, m in zip(aucs, ('stock', 'masked', 'reference'))), 'label AUC')
+        out['table5'].append([names[k], f'{sum(ink)} / {len(sel) - sum(ink)}'] +
+                             [f'{a:.4f}' for a in aucs] + [f'{b:.4f}' for b in briers])
     values['restored_auc'] = (f"{results['w00']['labels']['auc']['reference']:.3f} and "
                               f"{results['w060']['labels']['auc']['reference']:.3f}")
     for k, digits in (('w00', 4), ('w060', 4)):

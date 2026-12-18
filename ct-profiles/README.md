@@ -2,7 +2,7 @@
 
 Roman Sytnyk
 
-The software itself is in its own repository, [RomanSytnyk/ct-profiles](https://github.com/RomanSytnyk/ct-profiles). This folder keeps copies of the data files behind the paper's numbers, taken from that repository at version 2.1.0, revision `1121d2c`, and a script that recalculates every table and printed value from them.
+The software itself is in its own repository, [RomanSytnyk/ct-profiles](https://github.com/RomanSytnyk/ct-profiles). This folder keeps copies of the data files behind the paper's numbers, taken from that repository at version 2.2.0, revision `b858aad`, and a script that recalculates every table and printed value from them.
 
 ## Run the check
 
@@ -25,7 +25,8 @@ The script uses the Python standard library. It checks the digests in `inputs.sh
 | `input/pairs.csv` | `docs/pairs.csv` | Table 3 |
 | `input/partial.json` | `integration/flat/partial.json` | Table 4 and Fig. 2 |
 | `input/magnitude.json` | `integration/flat/magnitude.json` | Sizes of the score changes |
-| `input/results.json` | `integration/flat/results.json` | Table 5, the stress test and the flat restorations |
+| `input/label_points.csv` | `integration/flat/labels/label_points.csv` | Table 5, recalculated from the 354 label points |
+| `input/results.json` | `integration/flat/results.json` | The stress test, the flat restorations and a cross-check of Table 5 |
 | `input/demo.json` | `demo/README.md` and `demo/test_demo.py` | Table 1 |
 
 `sources.sha256` gives the digests of the original files in CT Profiles, so the copies can be compared with that repository. `results.json` holds the stress test with unsupported depths set to 255; the main comparison with zero fill comes from `partial.json`.
