@@ -2,6 +2,8 @@
 
 Roman Sytnyk · [ORCID](https://orcid.org/0000-0001-7820-9128) · Author copy, 18 December 2026
 
+For Section 4 of the combined paper, see the [calculation guide](../depth-surface/README.md). Tables 2 to 5 below correspond to Tables 5, 6, 7A and 8. The [four normalisation settings](../depth-surface/normalisation/README.md) extend the comparison in Table 7B. The appendix numbers in this folder refer to the earlier surface manuscript.
+
 This folder contains the counts and scripts I used to check the statistical results. Keep it together. The calculation runs offline on a CPU. I tested it with Python 3.11.18 and NumPy 2.4.6. NumPy is the only dependency outside the standard library. The tested version is listed in `requirements.txt`.
 
 ## Run the checks
@@ -18,7 +20,7 @@ To keep the recalculated tables, supply a new directory name.
 python -I -B run.py --out my-results
 ~~~
 
-Both commands verify file hashes and compare ten recalculated CSV files with `expected/`. The first uses a temporary folder. A successful run exits with status 0 and prints `PASS  Statistical replay complete.` Keep Python assertions enabled. Use the tested NumPy version to reproduce the random draws. Counts must agree exactly. I round the CSV output to ten decimal places. The comparison allows an absolute difference up to 2 × 10⁻⁹ for non-integer values.
+Each command verifies file hashes and compares ten recalculated CSV files with `expected/`. The first uses a temporary folder. A successful run exits with status 0 and prints `PASS  Statistical replay complete.` Keep Python assertions enabled. Use the tested NumPy version to reproduce the random draws. Counts must agree exactly. I round the CSV output to ten decimal places. The comparison allows an absolute difference up to 2 × 10⁻⁹ for non-integer values.
 
 ## Which results can I check?
 

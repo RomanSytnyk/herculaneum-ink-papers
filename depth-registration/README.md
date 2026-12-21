@@ -2,6 +2,8 @@
 
 Roman Sytnyk • 18 December 2026
 
+For Section 3 of the combined paper, see the [calculation guide](../depth-surface/README.md). Tables 2 to 4 keep their numbers. The appendix references below follow the earlier depth manuscript. The [supplement](../depth-surface/Supplement.md) gives the registration, sign and omission checks for the combined paper.
+
 ## Start with the numerical checks
 
 Open a terminal in this folder. Use Python 3.11 with NumPy. I tested Python 3.11.18 and NumPy 2.4.6 on a CPU. No data downloads or model weights are needed.
@@ -10,7 +12,7 @@ Open a terminal in this folder. Use Python 3.11 with NumPy. I tested Python 3.11
 python3 -I -B run.py --out results
 ~~~
 
-To compare the recalculated rows with Tables 2, 3, 4 and A1 and B1 and B2 of the paper, run
+To compare the recalculated rows with Tables 2 to 4, A1, B1 and B2 of the earlier paper, run
 
 ~~~sh
 python3 -I -B run.py --paper path/to/Depth_Focused.md

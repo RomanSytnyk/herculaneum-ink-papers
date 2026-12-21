@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the software version you used and the study whose results you report."
+title: "Herculaneum ink measurements"
+type: software
+authors:
+  - family-names: "Sytnyk"
+    given-names: "Roman"
+    orcid: "https://orcid.org/0000-0001-7820-9128"
+repository-code: "https://github.com/RomanSytnyk/herculaneum-ink-papers"

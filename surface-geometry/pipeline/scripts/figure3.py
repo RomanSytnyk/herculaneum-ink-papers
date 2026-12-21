@@ -202,15 +202,17 @@ def panels(window):
     return scores, mask
 
 
-def draw(window, output):
+def draw(window, output, merged=False):
     scores, mask = panels(window)
     h, w = mask.shape[:2]
     written = int(window["written"].sum())
     pct = written / (h * w)
     plate = Image.new("RGB", (2 * w + 48, h + 90), "white")
     pen = ImageDraw.Draw(plate)
+    score_title = "Volume score" if merged else "PVOL score"
+    score_detail = "PHerc. 841   /   w00" if merged else "PHerc0841   /   w00"
     for index, (tag, panel, title, detail) in enumerate([
-            ("score", scores, "PVOL score", "PHerc0841   /   w00"),
+            ("score", scores, score_title, score_detail),
             ("mask", mask, "Coverage mask", f"{pct:.1%} recorded")]):
         x = 16 + index * (w + 16)
         pen.rectangle((x, 10, x+w-1, 46), fill="#173c4d")
@@ -222,16 +224,16 @@ def draw(window, output):
         plate.paste(picture, (x, 75))
         with (output / f"w00_{tag}.png").open("xb") as file:
             picture.save(file, format="PNG")
-    with (output / "figure3.png").open("xb") as file:
+    with (output / ("figure7.png" if merged else "figure3.png")).open("xb") as file:
         plate.save(file, format="PNG")
 
 
-def render(root, output, keep_window=False):
+def render(root, output, keep_window=False, merged=False):
     mesh, volume = inputs(root, "w00")
     window = project_window(mesh, volume, BOUNDS)
     if keep_window:
         np.savez_compressed(output / "window.npz", **window)
-    draw(window, output)
+    draw(window, output, merged)
     flags = window["written"]
     report = dict(scroll="PHerc0841", segment="w00", bounds_y0_x0_y1_x1=BOUNDS,
                   pixels=flags.size, written=int(flags.sum()), display_limits=LIMITS,
@@ -248,8 +250,9 @@ if __name__ == "__main__":
                         help="Directory containing data/ and results/")
     parser.add_argument("--keep-window", action="store_true", help="Save numerical arrays for local checks")
     parser.add_argument("--check-contrast", action="store_true", help="Recompute display limits using both scrolls")
+    parser.add_argument("--merged", action="store_true", help="Use the labels and file name of Figure 7 in Depth_Surface")
     args = parser.parse_args()
     if args.check_contrast:
         check_contrast(args.root)
     args.output.mkdir(parents=True, exist_ok=False)
-    render(args.root, args.output, args.keep_window)
+    render(args.root, args.output, args.keep_window, args.merged)

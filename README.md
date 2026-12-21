@@ -1,41 +1,52 @@
-# Herculaneum ink detection: replication files for three papers
+# Herculaneum ink measurements
 
 Roman Sytnyk · [ORCID](https://orcid.org/0000-0001-7820-9128)
 
-This repository holds the counts, derived measurements and scripts behind four papers on ink detection in X-ray CT scans of Herculaneum papyri. Each folder recalculates the numerical results of one paper from aggregate data. It contains no CT volumes, labels or model weights.
+I use this repository to check measurements of ink in X-ray CT scans of Herculaneum papyri. The files include the measurements, counts and code needed to recalculate the tables on a CPU.
 
-| Folder | Paper |
+| Study | Where to start |
 |---|---|
-| `surface-geometry/` | Surface geometry and ink detection in small CT volumes of two Herculaneum scrolls |
-| `depth-registration/` | How depth registration changes contrast in X-ray CT of Herculaneum papyri |
-| `spatial-context/` | Spatial context and missing CT profiles in ink detection on Herculaneum papyri |
-| `ct-profiles/` | CT Profiles: tracking missing samples and planning block retrieval for ink detection in incomplete CT scans of Herculaneum papyri |
+| Depth registration and surface sampling in ink measurements from X-ray CT of Herculaneum papyri | [Supplementary methods and results](depth-surface/Supplement.md) · [Calculation guide](depth-surface/README.md) |
+| Spatial context and missing CT profiles in ink detection on Herculaneum papyri | [Spatial context](spatial-context/README.md) |
+| CT Profiles: tracking missing samples and planning block retrieval for ink detection in incomplete CT scans of Herculaneum papyri | [CT Profiles study](ct-profiles/README.md) · [Software](https://github.com/RomanSytnyk/ct-profiles) |
 
-The README in each folder explains its input files and output tables and how they relate to the tables and figures of the paper. `surface-geometry/pipeline/` also holds the full code of that study: point selection, geometry, inference, fine-tuning of the three stos variants, evaluation and figures. Its documents say which external data and model files each step needs. The CT Profiles software has its own repository, [RomanSytnyk/ct-profiles](https://github.com/RomanSytnyk/ct-profiles), and `ct-profiles/` here keeps pinned copies of the data behind that paper. The fine-tuned checkpoints are on Zenodo (https://doi.org/10.5281/zenodo.25393124), and `surface-geometry/pipeline/docs/training.md` gives their SHA-256 digests.
+## Check the depth and surface study
 
-## Running the checks
+I combined the depth and surface experiments in one manuscript. The [depth measurements](depth-registration/README.md) and [surface comparisons](surface-geometry/README.md) keep their original paths and table numbers. The [guide](depth-surface/README.md) maps them to the new numbering. The comparison of four ways to normalise the reader inputs is in [Table 7B](depth-surface/normalisation/README.md).
 
-The checks run offline on a CPU. They need Python 3.11 or later, and the surface-geometry and depth-registration checks also need NumPy. I tested them with Python 3.11.18 and NumPy 2.4.6. From the repository root run
+Run the following command from the repository root with Python 3.11 or later and NumPy. I used Python 3.11.18 and NumPy 2.4.6. The check runs offline without scans or model weights.
+
+```sh
+python3 -I -B verify.py --integrity --study depth-surface
+```
+
+This checks the file inventory, recalculates 36 CSV files and checks the seven supplementary tables. Add `--out results` to keep the files in a new directory. If you have the accompanying manuscript, add `--paper path/to/Depth_Surface.md` to compare its printed tables.
+
+## Check the complete repository
 
 ```sh
 python3 -I -B verify.py --integrity
 ```
 
-The command checks every file against `SHA256SUMS`, runs the four `run.py` scripts and compares 54 recalculated tables with the stored results. A successful run ends with `PASS. Four numerical checks and 54 output tables.` Add `--out DIR` to keep the tables. If you have the Markdown versions of the papers, `--papers DIR` also compares the printed tables, with the files at `DIR/Ink_CT/Ink_CT.md`, `DIR/Depth/Depth_Focused.md`, `DIR/Spatial/Spatial.md` and `DIR/CT_Profiles/CT_Profiles.md`. Each `run.py` also runs on its own from its folder.
+This runs all studies and produces 60 CSV files, including the 36 above. Each study also has its own instructions. For earlier manuscripts, `--papers DIR` looks for `Depth/Depth_Focused.md`, `Ink_CT/Ink_CT.md`, `Spatial/Spatial.md`, `CT_Profiles/CT_Profiles.md` and `Merged/Depth_Surface.md` under DIR. A missing paper skips only its text comparison. The older combined draft predates panel B. Use `--paper` for the current study.
 
-## Figures
+## Figures and source data
 
-The scripts in `figures/` redraw Figures 1 and 2 of the surface-geometry, spatial-context and CT Profiles papers from the tables in this repository. They need Pillow and the Arial TrueType fonts, and I tested them with Pillow 12.2.0.
+The [figure instructions](depth-surface/README.md#figures) cover Figures 1 to 7 of the combined paper. The first six use the numerical tables and a diagram of the sampling geometry. Figure 7 requires the PHerc. 841 mesh and volume scores. The [source pipeline](surface-geometry/pipeline/README.md) describes the external data, training and inference. The three fine-tuned stos checkpoints are on [Zenodo](https://doi.org/10.5281/zenodo.25393124).
+
+The scripts for the earlier papers also work from the root. The spatial context script accepts regular and bold Arial fonts after the output directory. On macOS it can find them in the system folder.
 
 ```sh
-python3 -I -B figures/spatial_context.py figures-out
-python3 -I -B figures/surface_geometry.py figures-out --fonts Arial.ttf "Arial Bold.ttf"
+python3 -I -B figures/spatial_context.py figures-out/spatial
+python3 -I -B figures/surface_geometry.py figures-out/surface --fonts Arial.ttf "Arial Bold.ttf"
 ```
 
-On macOS the first script finds Arial in the system folder. Elsewhere, give the regular and bold font files after the output folder. The other figures in the papers use CT projections or archived site-level data that are not in this repository.
+## Citation and terms
 
-## Data and licences
+Cite the study and the version of the repository you used. The [citation file](CITATION.cff) describes the software.
 
-The code is under the MIT licence (`LICENSE`), except `surface-geometry/pipeline/`, which keeps its own Apache-2.0 licence. The tables are derived from Vesuvius Challenge CT scans, surface meshes and annotations released under CC BY-NC 4.0, and I share them under the same terms (`LICENSE-DATA.md`). The optical profilometry data used in `depth-registration/` keep their own notice in `depth-registration/source/Profilometry_license.txt`. The papers give the sources and terms of the model weights.
+I share the derived measurements and results in CSV, JSON and NPZ files under [CC BY-NC 4.0](LICENSE-DATA.md). See the [optical data notice](depth-registration/source/Profilometry_license.txt) and [pipeline credits](surface-geometry/pipeline/NOTICE.md) for the original sources and their terms. I have left the raw CT scans and trained weights out of the repository.
 
-Earlier pilot studies on the same data are in the separate `herculaneum-ink-studies` repository.
+My original code and documentation use the [MIT licence](LICENSE) unless a separate licence applies. The original scripts and tests in `surface-geometry/pipeline/` use [Apache 2.0](surface-geometry/pipeline/LICENSE).
+
+I keep the earlier pilot work in `herculaneum-ink-studies`.
