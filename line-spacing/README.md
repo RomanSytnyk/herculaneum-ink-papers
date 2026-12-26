@@ -1,0 +1,63 @@
+# Line spacing in rolled Herculaneum papyri
+
+Roman Sytnyk · [ORCID](https://orcid.org/0000-0001-7820-9128)
+
+Code and data for the paper "Measuring line spacing in rolled Herculaneum papyri from CT". The program measures the distance between lines of writing on an ink map without reading the letters. It refuses to answer when the rows are not clear enough.
+
+## Check the results
+
+You need Python 3.11 or later with NumPy and SciPy. I used Python 3.11.18, NumPy 2.4.6 and SciPy 1.17.1. The check works offline and takes about 15 seconds.
+
+```sh
+python3 -I -B reproduce.py
+```
+
+It checks the files, repeats the measurements and compares six tables with `expected`. Add `--out results` to keep the tables. Add `--paper Line_Spacing.md` to look for the main numbers in the manuscript.
+
+```sh
+python3 -I -B test_spacing.py
+```
+
+This runs the program on synthetic images with no rows, weak rows and clear rows.
+
+## Files
+
+| File | Contents |
+|---|---|
+| `spacing.py` | The method. `measure` gives the spacing and the three checks. |
+| `reproduce.py` | All calculations for the paper that do not need the ink maps |
+| `extract.py` | Makes the profiles again from the public ink maps |
+| `opened_rolls.py` | Summary of the opened rolls. You have to save the table from the website yourself. |
+| `data/areas.csv`, `areas.npz` | Position and filtered strip profiles of 318 areas. Letters p and c are the original direction, q and d the area turned by 90 degrees. |
+| `data/two_scans.csv`, `two_scans.npz` | The same for the windows that two scans cover |
+| `data/counts.csv` | Marks of the three counters in pixels, with the scale of each image |
+| `data/test1_program.csv` | Results of the first, weaker rule in the first blind test |
+| `data/mesh_ratio.csv` | Real distance between mesh points along the height, divided by the distance on the flat map |
+| `data/gutters.csv`, `presence.csv` | Results of the two exploratory trials in Section 4.6. The code for these trials is not included. |
+| `search.py` | The rule for small or tilted pieces in Sections 4.4 and 4.6 |
+| `data/row_marks.csv` | Both ends of every row that the counters marked on the photographs, on sheets of six other papyri and on turned areas |
+| `data/fragments_program.csv`, `other_rolls.csv` | Saved results of the program on the fragments and on the six papyri. `reproduce.py` does not calculate them again. |
+| `data/maps.csv` | Names, sizes and SHA-256 digests of the 162 ink maps |
+
+A winding of −1 means that the file name has no winding number. I leave such sheets out of any comparison with the winding number.
+
+## Start from the ink maps
+
+The maps are not included. The first command downloads 142 MB from the open data of the Vesuvius Challenge. The second makes the profiles again and compares them with `data`. It also needs Pillow.
+
+```sh
+python3 -I -B extract.py get MAPS
+python3 -I -B extract.py build MAPS NEW_DIR
+```
+
+## What to know before you use it
+
+- The counts were made by a vision model; the marking was repeated three times. No person has counted the rows yet.
+- The first blind test failed. The rule in `measure` was written after it and was tested on new areas.
+- On two open fragments the number from CT was within 1.1% of the photograph, but the program refused to confirm it.
+- On nine sheets where the counters saw no rows, the program still answered on three.
+- An area has to be about 45 by 45 mm. The program was tested on PHerc. 139, 172 and 1667. Six other papyri did not pass my conditions. For PHerc. 172 I consider the results exploratory.
+
+## Terms
+
+My code is under the [MIT licence](LICENSE). The measurements in `data` and `expected` are under [CC BY-NC 4.0](LICENSE-DATA.md), because they come from Vesuvius Challenge data with these terms.
