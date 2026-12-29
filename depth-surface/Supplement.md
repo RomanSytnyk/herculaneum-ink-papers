@@ -107,6 +107,16 @@ Table S7. Coverage by class and by ink–background pair. A complete pair has a 
 
 For ink coverage p, background coverage q and AUC A among scored points, the three contributions are pqA, p(1 − q) and ½(1 − p)(1 − q). Their sum gives the formula in Section 4.6. On PHerc. 841, equal coverage in the two classes still left almost one pair in three without a score at one or more points.
 
-### S6. What can be repeated
+### S6. Additional checks
+
+**Depth of the edge.** On PHerc. 500P2, I located the largest outward fall in the smoothed CT profile and fitted a parabola through three consecutive differences. The position of its peak could move by up to half the spacing between layers. The median shifts of 1.54 and 1.51 µm describe changes in that estimate. The 5 µm step used for the contrast calculation came from interpolation. Of the 62 unmarked strips, one had only 79 usable positions out of 99. I required at least 80. The comparison of stripe widths used the 30 complete pairs.
+
+**Shared offsets.** I ran 32 shuffles in each of ten windows. I chose the five windows in Fig. 2 after seeing the results. The [other five](../depth-registration/roll/other_windows/README.md) came from windings with label masks. I placed each window where the mask covered the most pixels, subject to at least 85% block coverage in each scan. The gain in mean correlation fell below 0.10 in w033 and w047 in the figure and in w035 and w039 in the other set.
+
+**Spatial groups.** For [Table 9](additional/README.md), I kept the original scores and repeated the paired draws for J1. The bootstrap unit was one block or a group of 2 × 2 or 4 × 4 blocks within a segment. I used 2,000 draws for each row, starting with seed 20261244. After excluding 18 blocks on PHerc. 1447, 638 points contributed to the AUC. The estimate was 0.0322 at each grouping. The intervals for the larger groups included zero. I chose these checks after inspecting the earlier comparisons.
+
+**Figure 7.** I changed the padding rule first, keeping separate scales. I then fitted a common scale to measured samples. The last row compares the final setting with the initial one using the same paired draws. The changes add up before rounding. Each interval comes from its own distribution of paired differences (Table S5).
+
+### S7. What can be repeated
 
 The [calculation guide](README.md) lists the inputs and commands. The [paired input example](method/README.md) tests the two padding rules and measured zeros. The [block counts](normalisation/README.md) reproduce the paired AUCs. Repeating the original image analysis requires the scans, meshes, optical data, annotations and trained weights. The article gives the study references and the figure credits.

@@ -21,7 +21,7 @@ Run the following command from the repository root with Python 3.11 or later and
 python3 -I -B verify.py --integrity --study depth-surface
 ```
 
-This checks the file inventory, recalculates 36 CSV files and checks the seven supplementary tables. Add `--out results` to keep the files in a new directory. If you have the accompanying manuscript, add `--paper path/to/Depth_Surface.md` to compare its printed tables.
+This checks the file inventory, recalculates 43 CSV files and checks Tables S1 to S7. The calculation now includes the [five other windows](depth-registration/roll/other_windows/README.md) from Section 3.2 and [Table 9](depth-surface/additional/README.md). Add `--out results` to keep the files in a new directory. If you have the accompanying manuscript, add `--paper path/to/Depth_Surface.md` to compare its printed tables.
 
 ## Check the complete repository
 
@@ -29,11 +29,11 @@ This checks the file inventory, recalculates 36 CSV files and checks the seven s
 python3 -I -B verify.py --integrity
 ```
 
-This runs all studies and produces 60 CSV files, including the 36 above. Each study also has its own instructions. For earlier manuscripts, `--papers DIR` looks for `Depth/Depth_Focused.md`, `Ink_CT/Ink_CT.md`, `Spatial/Spatial.md`, `CT_Profiles/CT_Profiles.md` and `Merged/Depth_Surface.md` under DIR. A missing paper skips only its text comparison. The older combined draft predates panel B. Use `--paper` for the current study.
+This produces 67 CSV files, including the 43 above. The [line spacing study](line-spacing/README.md) has its own check. Each study also has its own instructions. For earlier manuscripts, `--papers DIR` looks for `Depth/Depth_Focused.md`, `Ink_CT/Ink_CT.md`, `Spatial/Spatial.md`, `CT_Profiles/CT_Profiles.md` and `Merged/Depth_Surface.md` under DIR. A missing paper skips only its text comparison. The older combined draft predates panel B. Use `--paper` for the current study.
 
 ## Figures and source data
 
-The [figure instructions](depth-surface/README.md#figures) cover Figures 1 to 7 of the combined paper. The first six use the numerical tables and a diagram of the sampling geometry. Figure 7 requires the PHerc. 841 mesh and volume scores. The [source pipeline](surface-geometry/pipeline/README.md) describes the external data, training and inference. The three fine-tuned stos checkpoints are on [Zenodo](https://doi.org/10.5281/zenodo.25393124).
+The [figure instructions](depth-surface/README.md#figures) cover Figures 1 to 7 of the combined paper. The first six use the numerical tables and a diagram of the sampling geometry. Figure 7 uses the paired changes in Table S5. All seven figures can be drawn without the scans or model weights. The [source pipeline](surface-geometry/pipeline/README.md) describes the external data, training and inference. The three fine-tuned stos checkpoints are on [Zenodo](https://doi.org/10.5281/zenodo.25393124).
 
 The scripts for the earlier papers also work from the root. The spatial context script accepts regular and bold Arial fonts after the output directory. On macOS it can find them in the system folder.
 

@@ -1,6 +1,6 @@
 # Analysis record for the paired inputs
 
-I summarised the plan after the run. The local plan for the additional comparison was dated 21 December 2026 at 17:24 CET. It was never registered publicly. The original file has SHA-256 digest is `5d29cd2f44021533968e0d0e8b650970e2f2b809ad2e19eef8952fbe89902713`. The digest identifies the plan in my archive. It gives no independent proof of when I wrote it.
+I summarised the plan after the run. The local plan for the additional comparison was dated 21 December 2026 at 17:24 CET. It was never registered publicly. The SHA-256 digest of the original file is `5d29cd2f44021533968e0d0e8b650970e2f2b809ad2e19eef8952fbe89902713`. The digest identifies the plan in my archive. It gives no independent proof of when I wrote it.
 
 ## Earlier results
 

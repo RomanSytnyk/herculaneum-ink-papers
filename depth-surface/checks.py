@@ -195,7 +195,7 @@ def run(results, panel, paper=None):
     summary = json.loads((SURFACE / 'pipeline/summary/coverage.json').read_text(encoding='utf-8'))
     y, x, y1, x1 = summary['bounds_y0_x0_y1_x1']
     require((y1-y)*(x1-x) == summary['pixels'] == 168000 and summary['written'] == 148213
-            and summary['display_limits'] == [89, 213], 'Figure 7 projection metadata')
+            and summary['display_limits'] == [89, 213], 'Coverage example in the earlier report')
     require([sum(r[k] for r in signs) for k in
              ('initially_positive', 'persisted', 'disappeared', 'appeared', 'nonnegative_in_each')]
             == [973, 1, 616, 1, 355], 'Paired sign counts')

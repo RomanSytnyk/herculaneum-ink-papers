@@ -250,7 +250,7 @@ if __name__ == "__main__":
                         help="Directory containing data/ and results/")
     parser.add_argument("--keep-window", action="store_true", help="Save numerical arrays for local checks")
     parser.add_argument("--check-contrast", action="store_true", help="Recompute display limits using both scrolls")
-    parser.add_argument("--merged", action="store_true", help="Use the labels and file name of Figure 7 in Depth_Surface")
+    parser.add_argument("--merged", action="store_true", help="Rebuild the coverage example from the earlier Depth_Surface draft")
     args = parser.parse_args()
     if args.check_contrast:
         check_contrast(args.root)

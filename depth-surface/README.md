@@ -18,20 +18,22 @@ Choose a new directory for the output. Omit `--out results` to run with temporar
 python3 -I -B verify.py --integrity --paper path/to/Depth_Surface.md
 ```
 
-The check compares the acquisition columns in Table 1 with the source inventories, the data rows in Tables 2 to 4, the numerical cells in Tables 5 to 8 and the rows in Supplementary Tables S1 to S7. Table 7A and Table 7B use the same 230 blocks. The verifier compares the class counts and every entry of the original matrices for the sheet and the tangent plane. A file hash checks the copy used for the calculation. It supplies no independent evidence about the scanner settings or the accuracy of the optical registration.
+The check compares the acquisition columns in Table 1 with the source inventories, the data rows in Tables 2 to 4, the numerical cells in Tables 5 to 8, all 11 rows of Table 9 and the rows in Supplementary Tables S1 to S7. Table 7A and Table 7B use the same 230 blocks. The verifier compares the class counts and every entry of the original matrices for the sheet and the tangent plane. A file hash checks the copy used for the calculation. It supplies no independent evidence about the scanner settings or the accuracy of the optical registration.
 
 ## Find a result
 
-The 36 CSV files consist of 20 depth tables, ten surface tables and six additional tables. Paths in the last column are relative to the output directory. The CSV files retain more digits than the printed tables.
+The 43 CSV files include 20 depth tables, ten surface tables, six tables for the paired comparisons and coverage, six for the other windows and one for Table 9. Paths in the last column are relative to the output directory. The CSV files retain more digits than the printed tables.
 
 | Paper | Original analysis | What to open |
 |---|---|---|
 | Table 1 | Volume and mesh names in the scan inventories | `depth-surface/acquisitions.csv` |
 | Table 2 and Figs. 1–2 | [Roll and development fragment](../depth-registration/roll/README.md) | `depth-registration/roll/table2.csv`, `figure2a.csv`, `figure2b.csv` |
+| Section 3.2 | [Five other windows](../depth-registration/roll/other_windows/README.md) | `depth-registration/roll/other_windows/shuffle.csv`, `storage_limits.csv` |
 | Tables 3–4 and Figs. 3–4 | [Controlled additions](../depth-registration/README.md) | `depth-registration/fragment/table3.csv`, `table4.csv`, `figure3.csv`, `figure4.csv` |
 | S1–S3 | Held-out fields, paired signs and cell weights | `depth-registration/fragment/table_A1.csv`, `depth-surface/signs.csv` and `cells.csv` |
 | Tables 5, 6, 7A and 8 | [Surface tables](../surface-geometry/README.md) 2, 3, 4 and 5, in order | `surface-geometry/estimates.csv` |
 | Table 7B and S4–S6 | [Normalisation](normalisation/README.md) | `depth-surface/normalisation/estimates.csv`, `contrasts.csv` and `depth-surface/table7b.md`. The padding groups are in [descriptive.csv](normalisation/statistics/descriptive.csv). |
+| Table 9 and Fig. 7 | [Grouping and paired changes](additional/README.md) | `depth-surface/table9.csv`, `depth-surface/normalisation/contrasts.csv` |
 | Section 4.6 and S7 | Coverage by class and by pair | `depth-surface/coverage.csv` |
 
 The [earlier input check](../surface-geometry/data/central.csv) used one pair per block. The new comparison uses all 3,861 points. The integer counts in [normalisation/counts](normalisation/counts) reproduce the paired AUCs and intervals. Small blocks can reveal the order of individual pairs. The counts omit coordinates, individual scores and raw tiles.
@@ -56,13 +58,13 @@ For Figures 5 and 6 I used Pillow 13.0.0 with Arial and Arial Bold. Supply paths
 python3 -I -B figures/surface_geometry.py figures-out/surface --fonts Arial.ttf "Arial Bold.ttf"
 ```
 
-Figure 7 needs local scores, per-crop write flags and the reference mesh in the [pipeline layout](../surface-geometry/pipeline/docs/inference.md). Set `TREE` to that directory. The script writes `figure7.png` and a coverage record to a new folder. Add `--check-contrast` to repeat the choice of display limits using the wider views on the two scrolls.
+The [Figure 7 script](additional/README.md) checks each entry of Table S5 against the paired estimates and intervals. It uses Matplotlib to draw the three comparisons for each scroll and writes a PNG and an SVG to a new directory.
 
-```sh
-python3 -I -B surface-geometry/pipeline/scripts/figure3.py figures-out/projection --merged --root "$TREE"
-```
+~~~sh
+python3 -I -B depth-surface/additional/draw.py --out figures-out/paired
+~~~
 
-The [recorded projection](../surface-geometry/pipeline/summary/coverage.json) gives the crop, the display limits and two array digests. The original projection had 148,213 scored pixels out of 168,000. The numerical check covers these recorded dimensions and counts. Only a source replay builds the projection again.
+An earlier draft illustrated missing scores on PHerc. 841. The [recorded projection](../surface-geometry/pipeline/summary/coverage.json) belongs to that example. The current Figure 7 uses only the paired estimates.
 
 ## Credit and data
 

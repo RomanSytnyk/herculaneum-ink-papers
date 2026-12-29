@@ -2,6 +2,8 @@
 
 I used four windows of PHerc. 139 to test whether agreement between two scans depends on where I set the origin for depth. The fifth window, labelled `343`, comes from PHerc. 343P. I used it during development and excluded it from the roll mean. No ink labels or trained models enter either calculation.
 
+The [other five windows](other_windows/README.md) complete the shuffle and storage checks in Section 3.2. I selected those windings for the availability of label masks and kept them out of the roll mean.
+
 ## Recalculate Table 2 and the numbers behind Figures 1 and 2
 
 Run this command in the folder containing `run.py`. From another working directory, give the path to the script. Choose a separate folder for the results.

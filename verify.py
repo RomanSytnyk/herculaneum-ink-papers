@@ -89,6 +89,30 @@ def merged_checks(out, paper):
     run_python(MERGED / 'method/test_paired_inputs.py')
 
 
+def additional_checks(out, paper):
+    """Repeat Section 3.2 and Table 9, then check all contrasts behind Figure 7."""
+    windows = out / DEPTH / 'roll/other_windows'
+    run_python(ROOT / DEPTH / 'roll/other_windows/run.py', windows)
+    series = []
+    for path in (windows.parent / 'figure2a.csv', windows / 'shuffle.csv'):
+        with path.open(encoding='utf-8', newline='') as stream:
+            series.extend(csv.DictReader(stream))
+    missed = sorted(r['window'] for r in series if float(r['gap']) < 0.10)
+    if (len(series) != 10 or len({r['window'] for r in series}) != 10 or
+            missed != ['w033', 'w035', 'w039', 'w047'] or
+            any(int(r['repeats']) != 32 or float(r['gap']) <= 0 or
+                abs(float(r['independent'])) > 0.05 or
+                max(float(r['coupled_Q']), float(r['independent_Q'])) >= 0 for r in series)):
+        raise ValueError('Section 3.2: shuffle results differ')
+    print('Shared offsets: 10 windows, 320 shuffles. Below 0.10: ' + ', '.join(missed), flush=True)
+    extra = MERGED / 'additional'
+    arguments = ['--out', out / 'depth-surface/table9.csv']
+    if paper:
+        arguments.extend(['--paper', paper])
+    run_python(extra / 'table9.py', *arguments)
+    run_python(extra / 'draw.py', '--check-only')
+
+
 def check(out, args):
     paper = args.paper
     dedicated = (ROOT / 'STUDY.md').is_file() and not (ROOT / 'spatial-context').exists()
@@ -127,8 +151,13 @@ def check(out, args):
     if early:
         print('Earlier draft. Checked Tables 2–8, panel A of Table 7 only. Panel B is absent.')
     merged_checks(out, None if early else paper)
+    table9_paper = paper
+    if args.papers and paper and not re.search(r'(?m)^Table 9\.', paper.read_text(encoding='utf-8')):
+        print('Earlier manuscript without Table 9. Checking archived counts only for this table.')
+        table9_paper = None
+    additional_checks(out, table9_paper)
     total = sum(1 for _ in out.rglob('*.csv'))
-    expected = 36 if short else 60
+    expected = 43 if short else 67
     if total != expected:
         raise ValueError(f'Expected {expected} output tables and found {total}')
     files = len(older) + int(bool(paper))
@@ -147,7 +176,9 @@ def integrity():
         with (ROOT / name).open('rb') as f:
             if hashlib.file_digest(f, 'sha256').hexdigest() != digest:
                 raise ValueError('Checksum mismatch in ' + name)
-    if not {'verify.py', 'depth-surface/checks.py', 'depth-surface/normalisation/verify.py'} <= seen:
+    if not {'verify.py', 'depth-surface/checks.py', 'depth-surface/normalisation/verify.py',
+            'depth-surface/additional/table9.py', 'depth-surface/additional/table9.csv',
+            'depth-surface/additional/draw.py', 'depth-registration/roll/other_windows/run.py'} <= seen:
         raise ValueError('Incomplete inventory')
     print(f'Checked {len(rows)} files.', flush=True)
 
