@@ -9,7 +9,7 @@ I use this repository to check measurements of ink in X-ray CT scans of Herculan
 | Depth registration and surface sampling in ink measurements from X-ray CT of Herculaneum papyri | [Supplementary methods and results](depth-surface/Supplement.md) · [Calculation guide](depth-surface/README.md) |
 | Spatial context and missing CT profiles in ink detection on Herculaneum papyri | [Spatial context](spatial-context/README.md) |
 | CT Profiles: tracking missing samples and planning block retrieval for ink detection in incomplete CT scans of Herculaneum papyri | [CT Profiles study](ct-profiles/README.md) · [Software](https://github.com/RomanSytnyk/ct-profiles) |
-| Measuring line spacing in rolled Herculaneum papyri from CT | [Line spacing study](line-spacing/README.md) · [Audit of the repeated marking](line-spacing/audit/README.md) |
+| Measuring line spacing in Herculaneum papyri using X-ray computed tomography | [Line spacing study](line-spacing/README.md) · [Manual line marks and checks](line-spacing/audit/README.md) |
 
 ## Check the depth and surface study
 
