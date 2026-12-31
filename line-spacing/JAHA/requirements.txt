@@ -1,0 +1,3 @@
+numpy>=2.0
+scipy>=1.11
+Pillow>=10  # for extract.py and gaps/replicate.py

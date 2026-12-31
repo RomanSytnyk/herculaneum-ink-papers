@@ -1,0 +1,7 @@
+source,spacing_mm,intervals,missing_lines
+lines_6_to_8,6.66,4.45,3
+cross_all,6.71,4.42,3
+cross_paired_upper,6.92,4.28,3
+cross_paired_lower,6.35,4.67,4
+common_strip_a,6.56,4.52,4
+common_strip_b,6.40,4.63,4

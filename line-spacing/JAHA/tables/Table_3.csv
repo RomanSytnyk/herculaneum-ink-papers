@@ -1,0 +1,6 @@
+fragment,lines,IR_marks_mm,IR_spectrum_mm,CT_window_mm,CT_decision,traced_letters_mm
+PHerc. Paris 2 Fr. 143,12,3.89,3.87,3.85,rejected,3.87
+PHerc. 500 P2,7,6.33,6.47,6.40,rejected,6.58
+PHerc. Paris 2 Fr. 47,7,3.50,,,,Not tested
+PHerc. 51 Cr4 Fr8,6,4.41,4.48,,,
+PHerc. 1667 Cr1 Fr3,3,6.57,4.55,,,

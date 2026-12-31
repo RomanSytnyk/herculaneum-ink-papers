@@ -1,0 +1,13 @@
+# Counting withheld rows
+
+Exploratory analysis specified locally after the original results and inspection of the data structure, before computing gap outcomes. No prospective registration. No new readers. Show all outcomes.
+
+Use the 27 upright areas in test 2 as the main sample, whether or not they passed rule 2. Repeat separately on the 29 non-repeat areas of test 1. Do not pool the tests. Use only the K, M and R coordinates and archived display images with the archived vertical scale. No grid fits, detector marks, original acceptances or predictions enter the selection or estimator.
+
+Sort all marks by height. A line requires exactly one mark from each series within a total vertical span of 1.5 mm. Use the median ordinate. For an unambiguous match, require a unique triple for each mark and no other mark between its extremes. Unmatched marks break runs. Never filter on the regularity of intervals. Use every internal block of 1, 2 and 3 adjacent matched lines with two matched lines left above and two below in the same run. Each boundary therefore has one adjacent intact interval outside the gap. The targets are counts of agreed marks. Even all three readings may miss a real line.
+
+Remove the full band strictly between the two surviving boundary centres. Keep the two outside crops separate. Withhold all interior coordinates. Divide the centre distance by each estimate of spacing, round half up, subtract one and floor at zero, without clipping at three. Never pass the planned count to the predictors.
+
+Main image estimate: on the two outside crops, resize independently by box averaging to 0.2 mm and treat displayed pixels as observed. Use the archived strip filter, Hann weighting and cross spectrum, without the rule 2 screen. Omit crops shorter than 12 mm or with fewer than six usable strips. Average available spectra equally over crops before maximising over angle and frequency, with the original peak interpolation. No estimate for an edge peak or no usable crop. Never join flanks or use pixels from the missing band for filtering. Boundaries supplied manually, no automatic gap detection. Check invariance to replacing the entire withheld band.
+
+Compare against the arithmetic mean of the two outer intervals from the surviving marks and a fixed 5.60 mm from the published comparison data. Report exact counts by gap size, failures, coverage and area counts. Include unreturned estimates in denominators for exact counts. Also average exact fractions with equal weight per eligible area. Record errors and results by roll. These overlapping placements are dependent. Avoid statistical inference to new rolls. Repeat with a stricter 1.0 mm matching tolerance as a sensitivity check.

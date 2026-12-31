@@ -1,0 +1,22 @@
+Line spacing. Analysis of supplied reference tables and raw marks.
+Original areas, segments, segments also in test 1: 27 26 3
+Original areas with answer, with grid, with both: 16 18 13
+Comparisons by roll: Counter({'PHerc0139': 9, 'PHerc0172': 2, 'PHerc1667': 2})
+Comparisons restricted to previously unseen segment IDs: 11
+After also dropping PHerc0139 w046: 10 within 5%: 10
+Largest relative difference (%) 2.1058102939402357
+No grid: 4 marks: [4, 4, 4] answer: 0
+No grid: 13 marks: [2, 2, 0] answer: 1
+No grid: 18 marks: [0, 0, 0] answer: 0
+No grid: 19 marks: [0, 0, 0] answer: 1
+No grid: 20 marks: [3, 0, 0] answer: 1
+No grid: 25 marks: [3, 3, 3] answer: 0
+No grid: 26 marks: [0, 0, 0] answer: 0
+No grid: 27 marks: [0, 0, 0] answer: 0
+No grid: 34 marks: [3, 3, 3] answer: 0
+PHerc0139 scan pairs selected/available records: 28 35 within 5%: 28
+PHerc1667 scan pairs selected/available records: 6 19 within 5%: 6
+Number of strips for accepted areas (all sets): Counter({8: 140, 7: 15})
+Checking the random-shift gate at 20 extra seeds (1001 to 1020).
+Variable decision: area 1 original False accepted 2 / 20
+Variable decision: area 6 original True accepted 17 / 20

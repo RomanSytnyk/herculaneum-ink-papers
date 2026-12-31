@@ -1,0 +1,3 @@
+# Preserve the bytes recorded in SHA256SUMS on checkouts with automatic CRLF conversion.
+* -text
+*.csv whitespace=cr-at-eol

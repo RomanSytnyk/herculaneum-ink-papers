@@ -1,0 +1,2 @@
+area,position,y_px,px_per_mm,prev_px,next_px,mean_darkness_L,mean_darkness_R,interval_mm,above_mm,below_mm
+23,8,496,13.05,420,567,61.563013525470865,98.43298059964727,11.264367816091953,5.82375478927203,5.440613026819923

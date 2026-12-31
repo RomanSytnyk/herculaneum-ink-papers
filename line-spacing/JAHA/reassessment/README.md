@@ -1,0 +1,31 @@
+# Supplementary calculations for Tables 2, 4 and 6 and Figures 5 and 6
+
+All calculations in this directory are exploratory. They were added after inspection of the original results. The manual coordinates in audit/K.csv, audit/M.csv and audit/R.csv are unchanged. They are repeat measurements by the author. No independent reader took part. All scripts start from images or profiles included in this archive. Run the commands in the parent directory. Use Python without optimization.
+
+    python3 -B reassess.py
+
+Use the optional --maps MAPS argument to check the included crop pixel by pixel against the original SHA-256 verified JPEG. To export new tables to an empty destination, specify --out NEW_DIRECTORY. The default compares 11 tables and writes nothing. To regenerate the figures, supply two local TrueType fonts in place of the font paths below. The supplied TIFFs were produced with Arial and Arial Bold.
+
+    python3 -B reassessment_figures.py --font Arial.ttf --bold ArialBold.ttf --out NEW_FIGURES
+
+## Single profile and cross spectrum
+
+The full set of rules was applied separately to each estimator. For the single profile, the power spectrum of the average normalized strip profile was used in all three checks, including recomputation on the halves, in 200 shifted samples with the same seed, and on the transpose. The same criteria had been developed for the cross spectrum. The comparison does not imply that these thresholds are optimal for either estimator. See estimators.csv for each decision and comparison.csv for the summaries. The rows marked own give the results after selection in the [comparison of the two methods](../measurements.md) following Table 2. The original common selection in experiments/expected/summary.csv remains available. The two sets of accepted areas coincide for the recorded seeds.
+
+## Sequence of marks and number of masked lines
+
+mark_summary.csv and locations.csv reproduce the groups on all 27 original images of the second experiment. For each of the 238 group medians, the half of the image with the greater mean darkness was determined within 1 mm above and below that position. The central column of an odd-width image was assigned to the right half. The field same_of_12 counts matches to this assignment for four half-heights (0.50, 0.75, 1, 1.25 mm) and three horizontal displacements of the dividing line (−2, 0, +2 mm). The side of the stronger signal is a diagnostic. The original marks contain no horizontal coordinates or column identifications.
+
+influence.csv gives the number of matches with the marked sequence, discrepancies of at least two lines, results without a count, and percentages by trial and by area. The data are the test 2 predictions at 1.5 mm in additional/predictions.csv. The script checks the position of every gap and every masked mark. Values of sample are all (original), omit_N (one area removed), only_N and grid (areas in Table 4 with a manual estimate in the second experiment of Table 2). The last group excludes areas 1 and 23 because neither had the requisite two grid fits. The availability of a fit favors regular sequences. No subset replaces the original results. Counts are based on overlapping trials and do not estimate independent probabilities of success.
+
+split_spacing.csv and split_trials.csv give a separate analysis of areas 1 and 23 of PHerc. 172. Each mark is assigned to the darker half as described above. The same masking procedure was applied within each half. The count between any two marks assumes that all intermediate lines in that half were marked. In area 23 in particular, this assumption is doubtful. Missing estimates are blank or nan. The 27 additional trials use different sequences and were not added to the 289 trials. The diagrams were prepared from the original audit images with the diagnostic side assignments.
+
+## PHerc. 1667, column 6
+
+The source is the 2.399 µm map of w036 in data/maps.csv. The file w036.png is a lossless copy of the upper left 44 × 66 mm of the decoded greyscale JPEG, rounded to whole pixels. One pixel is 0.019192 mm. See G. Angelotti et al., https://arxiv.org/abs/2606.29085v2, Fig. 3d, band I, p. 9, and col. 6, p. 28. The published image and preliminary transcription were consulted when locating the area and choosing possible traces. The upper and lower parts are separated horizontally. The identification of the two traces is provisional. No independent papyrological reading or registration of the two surfaces is claimed.
+
+The boxes in centroids.csv use coordinates in millimetres, positive rightwards and downwards from the upper left of w036. Lower and upper box limits in each direction were rounded to pixel edges, with the last edge excluded. Pixel-center coordinates were weighted by the excess of the map value above the threshold. In each of the last three rows four strips 5 mm wide were used to fit a common slope after subtracting the mean coordinates for each row. The line centers and local spacing were evaluated at x = 10 mm. The three-row estimate and the horizontal calculation are listed as observed and horizontal in inclination.csv. The entries line_6, line_7 and line_8 use individual slopes. Angles from −5° to +5° are additional sensitivity checks. Inclination was estimated geometrically here, outside the ±3° spectral search.
+
+The upper and lower positions were varied separately in boundary_offsets.csv. The 25 pairs of offsets at each threshold are deterministic choices and do not give probabilities. The reference spacing for roll_count is the median of w013, w018 and w023. The local_count uses the two intervals in the three surviving rows. For spectrum_count the 21 × 20 mm crop at x = 0–21 mm and y = 45–65 mm was processed with the same short-window routine as the masking experiment. See short_windows.csv for the other windows. These windows are too small for rule 2 and are not included in the segment medians. The centroids and fitted slope locate possible anchors only. The physical limits of the loss and the attribution of the marks cannot be established from the geometric calculation.
+
+For the open circle in Fig. 5B, the paired windows and the alternative reference spacings, see [the calculations for Table 6 and the six pairs of windows](../placement/README.md).

@@ -1,0 +1,83 @@
+name,value
+PHerc0139 two scans: sheets,28.0
+PHerc0139 two scans: within 5%,28.0
+PHerc0139 two scans: within 3%,24.0
+PHerc0139 two scans: median difference %,0.9984945190977923
+PHerc0139 two scans: largest difference %,4.025981064054762
+PHerc0139 two scans: rank correlation,0.90311986863711
+PHerc0139 two scans: SD between windings mm,0.2527105081079556
+PHerc0139 two scans: SD of the difference mm,0.08900906799093568
+PHerc0139 mesh ratio: lowest,0.989699
+PHerc0139 mesh ratio: highest,0.995965
+PHerc1667 two scans: sheets,6.0
+PHerc1667 two scans: within 5%,6.0
+PHerc1667 two scans: within 3%,4.0
+PHerc1667 two scans: median difference %,2.657166775387082
+PHerc1667 two scans: largest difference %,4.417232744030408
+test 1: compared sheets,17.0
+test 1: within 3%,64.70588235294117
+test 1: within 5%,94.11764705882352
+test 1: median difference %,1.3486231151119021
+test 1: largest difference %,22.998960429886584
+test 2: compared sheets,13.0
+test 2: within 3%,100.0
+test 2: within 5%,100.0
+test 2: median difference %,0.3309211339291185
+test 2: largest difference %,2.1058102939402357
+test 2: turned areas refused,7.0
+test 2: sheets without visible rows,9.0
+test 2: of these refused,6.0
+test 2: visible rows but refused,5.0
+PHerc0139: areas,32.0
+PHerc0139: answered,17.0
+PHerc0139: sheets with an answer,17.0
+PHerc0139: median mm,4.8965690088135485
+PHerc0139: lowest mm,4.55896201341763
+PHerc0139: highest mm,5.147556659097994
+PHerc0139: sheets with a winding number,17.0
+PHerc0139: rank correlation with winding,0.26960784313725494
+PHerc0139: windings with both results,15.0
+"PHerc0139: both results, median difference %",1.4419620038875536
+"PHerc0139: both results, largest difference %",6.026283775121599
+PHerc1667: areas,24.0
+PHerc1667: answered,16.0
+PHerc1667: sheets with an answer,3.0
+PHerc1667: median mm,6.7124652646722165
+PHerc1667: lowest mm,6.682088050723299
+PHerc1667: highest mm,6.820044162328169
+PHerc0172: areas,226.0
+PHerc0172: answered,105.0
+PHerc0172: sheets with an answer,37.0
+PHerc0172: median mm,5.827910398594035
+PHerc0172: lowest mm,4.640193635862381
+PHerc0172: highest mm,6.623350952437265
+PHerc0172: sheets with a winding number,28.0
+PHerc0172: rank correlation with winding,0.7186644772851669
+PHerc0172: sheets with a mesh,28.0
+PHerc0172: of these with one answer,14.0
+PHerc0172: correlation on these,0.7186644772851669
+PHerc0172: correlation after stretch correction,0.6781609195402298
+PHerc. 1667 Cr1 Fr3 photograph mm,6.567081949841479
+PHerc. 500 P2 photograph mm,6.331796720254965
+PHerc. 500 P2 ink map from CT mm,6.4
+PHerc. 500 P2 ink map from CT: difference %,1.0771552334720047
+PHerc. 500 P2 letters drawn on the photograph mm,6.579
+PHerc. 500 P2 letters drawn on the photograph: difference %,3.904156918908175
+PHerc. 51 Cr4 Fr8 photograph mm,4.412648683018221
+PHerc. Paris 2 Fr. 143 photograph mm,3.8861114678617965
+PHerc. Paris 2 Fr. 143 ink map from CT mm,3.848
+PHerc. Paris 2 Fr. 143 ink map from CT: difference %,0.9807095904731278
+PHerc. Paris 2 Fr. 143 letters drawn on the photograph mm,3.87
+PHerc. Paris 2 Fr. 143 letters drawn on the photograph: difference %,0.4145909862606434
+PHerc. Paris 2 Fr. 47 photograph mm,3.504172730371567
+photographs: largest spread of counters %,1.5111316759537363
+turned areas with counted rows,0.0
+PHerc1667 columns: gaps with a partner %,63.1578947368421
+PHerc1667 columns: smallest step mm,69.0
+PHerc1667 columns: largest step mm,75.0
+"PHerc0139 rhythm found, original windows %",99.30555555555556
+"PHerc0172 rhythm found, original windows %",90.75101058132292
+"PHerc1667 rhythm found, original windows %",95.35714285714285
+"PHerc0139 rhythm found, turned windows %",75.46296296296295
+"PHerc0172 rhythm found, turned windows %",80.28499844899747
+"PHerc1667 rhythm found, turned windows %",73.02721088435375
