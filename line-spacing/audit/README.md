@@ -10,7 +10,9 @@ The preliminary marks in [data/counts.csv](../data/counts.csv) were made by a vi
 
 In [results.csv](results.csv), `original_mm` refers to the preliminary model marks. The columns `K`, `M` and `R` contain fitted spacings from the manual readings. The median of at least two valid readings is stored in `second_panel_mm`. The current Table 2 uses this value as the reference. The earlier draft called the manual comparison Table 2B.
 
-For each test, keep the rows with `turned = 0` and both `program_mm` and `second_panel_mm` present. The relative difference is `100 * abs(program_mm / second_panel_mm - 1)`. The first test gives 22 pairs. The second gives 16 pairs, with a median difference of 1.03% and a maximum of 3.67%. For the single-profile comparison in Section 5.4, use the same 16 rows and substitute `single_profile_mm` for `program_mm`. This gives a median of 0.62% and a maximum of 3.66%.
+For each test, keep the rows with `turned = 0` and both `program_mm` and `second_panel_mm` present. The relative difference is `100 * abs(program_mm / second_panel_mm - 1)`. The first test gives 22 pairs. The second gives 16 pairs, with a median difference of 1.03% and a maximum of 3.67%. For the single-profile comparison on the selected areas in Table 3, use the same 16 rows and substitute `single_profile_mm` for `program_mm`. This gives a median of 0.62% and a maximum of 3.66%.
+
+For all 23 manual estimates, including the seven areas excluded by rule 2, see [the paired comparison](../experiments/README.md). Figure 4 in the current manuscript shows the opened fragments. The old figure4.py script concerns preliminary readings only.
 
 The original code uses “sheet” for an image area. The historical label “without visible rows” means fewer than two acceptable grid fits. Five of the nine such records have marks. Transposed controls were made by exchanging axes.
 

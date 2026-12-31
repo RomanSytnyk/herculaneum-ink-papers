@@ -4,6 +4,15 @@ Roman Sytnyk · [ORCID](https://orcid.org/0000-0001-7820-9128)
 
 The program measures the distance between lines of writing on an ink map without reading the letters. It refuses to answer when the rows are not clear enough.
 
+## Results in the current manuscript
+
+- **Two scans.** Of 54 segments, 34 gave paired estimates. All 34 pairs agreed within 5%. See [the scan data](expected/two_scans.csv) and the exclusions in reproduce.py.
+- **Table 2.** [The manual readings](audit/README.md) give 22 pairs in test 1 and 16 in test 2. The test summaries in expected/summary.csv refer to earlier model marks.
+- **Table 3.** [The paired comparison](experiments/expected/areas_23.csv) includes all 23 areas with manual estimates. Each method agreed within 5% on 20. Rule 2 kept 16, including none of the three large discrepancies. The single profile had the smaller median difference on those 16 areas.
+- **Table 4.** [The fragment search](experiments/expected/ct_search.csv) found one passing window on each of two fragments. Neither had a second passing window. No fragment met the rule. Use [the direct infrared measurements](experiments/expected/paired.csv) for the comparison without baseline marks.
+
+Run **python3 -B experiments/replicate.py** from this directory to check the [additional analyses](experiments/README.md). These include the rejected cases and all transposed controls.
+
 ## Which marks are used in Table 2?
 
 The author has clarified that [K](audit/K.csv), [M](audit/M.csv) and [R](audit/R.csv) are manual readings. The previous description of these files as model output was incorrect. The preliminary marks made by a vision model are in [data/counts.csv](data/counts.csv). The [audit note](audit/README.md) explains how to reproduce the manual comparison. No marks or measurements have changed.
@@ -29,7 +38,7 @@ This runs the program on synthetic images with no rows, weak rows and clear rows
 | File | Contents |
 |---|---|
 | `spacing.py` | The method. `measure` gives the spacing and the three checks. |
-| `reproduce.py` | All calculations for the paper that do not need the ink maps |
+| `reproduce.py` | Original calculations, including the preliminary comparisons |
 | `extract.py` | Makes the profiles again from the public ink maps |
 | `opened_rolls.py` | Summary of the opened rolls. You have to save the table from the website yourself. |
 | `data/areas.csv`, `areas.npz` | Position and filtered strip profiles of 318 areas. Letters p and c are the original direction, q and d the area turned by 90 degrees. |
@@ -58,10 +67,10 @@ python3 -I -B extract.py build MAPS NEW_DIR
 
 - The manual check followed the preliminary tests. Its three readings of the same image give one estimate if at least two grids can be fitted.
 - The first blind test failed. The rule in `measure` was written after it and was tested on new areas.
-- On two open fragments the number from CT was within 1.1% of the photograph, but the program refused to confirm it.
+- On two opened fragments the candidate CT periods differed from the direct infrared estimates by 0.59% and 1.09%. Neither counts as an accepted measurement.
 - In the second preliminary test, nine areas lacked two valid grid fits. The program accepted three of these nine areas.
 - An area has to be about 45 by 45 mm. The program was tested on PHerc. 139, 172 and 1667. Six other papyri did not pass my conditions. For PHerc. 172 I consider the results exploratory.
 
 ## Terms
 
-My code is under the [MIT licence](LICENSE). The measurements in `data` and `expected` are under [CC BY-NC 4.0](LICENSE-DATA.md), because they come from Vesuvius Challenge data with these terms.
+My code is under the [MIT licence](LICENSE). The measurements in `data`, `expected` and `experiments` are under [CC BY-NC 4.0](LICENSE-DATA.md), because they come from Vesuvius Challenge data with these terms.
