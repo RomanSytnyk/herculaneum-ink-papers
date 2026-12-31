@@ -1,4 +1,4 @@
-# Measuring line spacing in Herculaneum papyri using X-ray computed tomography
+# Measuring Line Spacing in Herculaneum Papyri Using X-ray Computed Tomography
 
 Roman Sytnyk · [ORCID](https://orcid.org/0000-0001-7820-9128)
 
@@ -10,8 +10,15 @@ The program measures the distance between lines of writing on an ink map without
 - **Table 2.** [The manual readings](audit/README.md) give 22 pairs in test 1 and 16 in test 2. The test summaries in expected/summary.csv refer to earlier model marks.
 - **Table 3.** [The paired comparison](experiments/expected/areas_23.csv) includes all 23 areas with manual estimates. Each method agreed within 5% on 20. Rule 2 kept 16, including none of the three large discrepancies. The single profile had the smaller median difference on those 16 areas.
 - **Table 4.** [The fragment search](experiments/expected/ct_search.csv) found one passing window on each of two fragments. Neither had a second passing window. No fragment met the rule. Use [the direct infrared measurements](experiments/expected/paired.csv) for the comparison without baseline marks.
+- **Table 5 and Figure 6.** In [289 overlapping gaps](gaps/README.md), the image gave 226 exact counts, the two nearest intact intervals gave 238 and a fixed spacing of 5.60 mm gave 180. The gap borders came from the manual readings. The two sets of 23 areas in Tables 3 and 5 share 21 areas.
 
-Run **python3 -B experiments/replicate.py** from this directory to check the [additional analyses](experiments/README.md). These include the rejected cases and all transposed controls.
+Run the following checks from this directory after installing the dependencies in [gaps/requirements.txt](gaps/requirements.txt) with Python 3.12.
+
+    python3 -B audit/check_tables.py
+    python3 -B experiments/replicate.py
+    python3 -B gaps/replicate.py
+
+The [additional analyses](experiments/README.md) cover Tables 3 and 4. The [masking test](gaps/README.md) starts from the original display images and includes both tests and both matching tolerances. The [Figure 6 script](gaps/figure6.py) is optional.
 
 ## Which marks are used in Table 2?
 
@@ -56,7 +63,7 @@ A winding of −1 means that the file name has no winding number. I leave such s
 
 ## Start from the ink maps
 
-The maps are not included. The first command downloads 142 MB from the open data of the Vesuvius Challenge. The second makes the profiles again and compares them with `data`. It also needs Pillow.
+The full maps are not included. The [display crops](audit/stimuli) suffice for the masking test. The first command downloads 142 MB from the open data of the Vesuvius Challenge. The second makes the profiles again and compares them with `data`. It also needs Pillow.
 
 ```sh
 python3 -I -B extract.py get MAPS
@@ -73,4 +80,4 @@ python3 -I -B extract.py build MAPS NEW_DIR
 
 ## Terms
 
-My code is under the [MIT licence](LICENSE). The measurements in `data`, `expected` and `experiments` are under [CC BY-NC 4.0](LICENSE-DATA.md), because they come from Vesuvius Challenge data with these terms.
+My code is under the [MIT licence](LICENSE). The measurements in `data`, `expected`, `experiments` and `gaps` are under [CC BY-NC 4.0](LICENSE-DATA.md), because they come from Vesuvius Challenge data with these terms.
