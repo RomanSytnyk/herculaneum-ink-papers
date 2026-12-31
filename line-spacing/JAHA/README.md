@@ -23,9 +23,9 @@ In columns 16–18 of PHerc. 1667, three lines were masked in each column. The s
 
 ## Attribution of the marks
 
-The author marked the same images by hand in three series, K, M and R. Their order was changed for each series. The preliminary results were already known to the author. The three series characterize the repeatability of measurements made by one person. In the archived tables `reader` designates a series. Where at least two grids could be fitted, `second_panel_mm` gives the median of the corresponding estimates. An earlier account attributed the marks incorrectly. A subsequent correction left the number of observers unclear. The coordinates and keys have been retained.
+The author marked the same images by hand in three series, K, M and R. Their order was changed for each series. The preliminary results were already known to the author. The three series characterize the repeatability of measurements made by one person. In the archived tables `reader` designates a series. Where at least two grids could be fitted, `second_panel_mm` gives the median of the corresponding estimates. An earlier note attributed these marks to a vision model. The correction identified them as manual measurements made by one observer. The coordinates and keys have been retained.
 
-The preliminary marks on the maps in [counts.csv](data/counts.csv) and on the infrared photographs in [row_marks.csv](data/row_marks.csv) are separate from K, M and R. Their origin is described in the Acknowledgments of the paper. The field `eye` in [blind_tests.csv](expected/blind_tests.csv) refers to the preliminary tests. The additional examples in columns 6 and 16–18 were selected with the preliminary transcription available. See [Angelotti et al., version 2](https://arxiv.org/abs/2606.29085v2), pp. 9, 28 and 31–32.
+The preliminary marks on the maps in [counts.csv](data/counts.csv) and on the infrared photographs in [row_marks.csv](data/row_marks.csv) are separate from K, M and R. These marks were also made by the author. The field `eye` in [blind_tests.csv](expected/blind_tests.csv) refers to the preliminary tests. The additional examples in columns 6 and 16–18 were selected with the preliminary transcription available. See [Angelotti et al., version 2](https://arxiv.org/abs/2606.29085v2), pp. 9, 28 and 31–32.
 
 ## Repeating the calculations
 

@@ -6,7 +6,7 @@ Run these commands from the directory containing verify_all.py. The first checks
     python3 -B audit/check_tables.py
     python3 -B experiments/replicate.py
 
-The last command checks the files against checksums.txt and writes to a temporary directory. It compares all 11 CSV files with [expected](expected) using absolute and relative tolerances of 1e-7. The earlier expected directory one level up is preserved. Its test results use preliminary model marks.
+The last command checks the files against checksums.txt and writes to a temporary directory. It compares all 11 CSV files with [expected](expected) using absolute and relative tolerances of 1e-7. The earlier expected directory one level up is preserved. Its test results use the preliminary marks.
 
 ## Manual comparison and selection
 

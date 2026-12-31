@@ -1,4 +1,4 @@
-"""Plot the preliminary tests using model marks. The figure number in this filename belongs to the original draft. Run python3 -I -B audit/figure4.py OUTPUT.png"""
+"""Plot the preliminary tests. The figure number in this filename belongs to the original draft. Run python3 -I -B audit/figure4.py OUTPUT.png"""
 from pathlib import Path
 import csv,sys
 import numpy as np
